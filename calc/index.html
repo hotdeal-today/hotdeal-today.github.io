@@ -9,7 +9,6 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#FBF7EF">
 <meta name="naver-site-verification" content="f199e00fe58589fc64b0b5c905635b8318cbbfb7" />
-<meta name="google-site-verification" content="" />
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="오늘의 생활 정보">
@@ -20,14 +19,12 @@
 <meta property="og:image" content="https://hotdeal-today.github.io/calc/og-5060.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2026 5060 지원금·건강 환급금 1분 조회기">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="2026 5060 지원금·건강 환급금 1분 조회기">
 <meta name="twitter:description" content="나이와 가구 형태만 고르면 2026년에 받을 수 있는 지원금·환급금을 한 번에 확인할 수 있어요.">
 <meta name="twitter:image" content="https://hotdeal-today.github.io/calc/og-5060.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+<meta name="twitter:image:alt" content="2026 5060 지원금·건강 환급금 1분 조회기">
 
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1MKV51FP6F"></script>
@@ -112,7 +109,7 @@ gtag('config', 'G-1MKV51FP6F');
     --ivory:#FBF7EF;
     --paper:#FFFDF8;
     --ink:#1E2A24;
-    --body:#3B3A34;
+    --body:#34332D;
     --green:#22483B;
     --green-2:#3E6B57;
     --green-soft:#EDF3EE;
@@ -135,7 +132,7 @@ gtag('config', 'G-1MKV51FP6F');
     word-break:keep-all;
     overflow-wrap:break-word;
   }
-  h1,h2,h3{color:var(--ink); font-family:"Noto Serif KR","Apple SD Gothic Neo","Nanum Myeongjo",serif; letter-spacing:-.02em; line-height:1.3}
+  h1,h2,h3{color:var(--ink); font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif; font-weight:800; letter-spacing:-.03em; line-height:1.3}
   a{color:var(--green-2)}
   .wrap{max-width:780px; margin:0 auto; padding:0 20px}
   .skip{position:absolute; left:-9999px}
@@ -153,9 +150,9 @@ gtag('config', 'G-1MKV51FP6F');
     overflow:hidden;
   }
   .hero::after{
-    content:"2026";
+    content:"2026" / "";
     position:absolute; right:-14px; bottom:-34px;
-    font-family:"Noto Serif KR",serif; font-weight:700;
+    font-family:"Pretendard","Malgun Gothic",sans-serif; font-weight:700;
     font-size:150px; line-height:1; letter-spacing:-.04em;
     color:rgba(34,72,59,.05);
     pointer-events:none;
@@ -171,8 +168,8 @@ gtag('config', 'G-1MKV51FP6F');
   }
   .hero h1 em{
     font-style:normal;
-    background:linear-gradient(transparent 64%, var(--coral-soft) 64%);
     color:var(--coral-dark);
+    box-shadow:inset 0 -0.3em 0 var(--coral-soft);
   }
   .lede{
     margin:0 0 22px; max-width:610px;
@@ -201,7 +198,7 @@ gtag('config', 'G-1MKV51FP6F');
     background:var(--green); color:#fff;
     font-size:12.5px; font-weight:700; letter-spacing:.04em;
   }
-  .calc-head h2{margin:0; font-size:23px}
+  .calc-head h2{margin:0; font-size:23px; font-weight:700}
   .step{padding:20px 0; border-top:1px dashed var(--line)}
   .step:first-of-type{border-top:0; padding-top:14px}
   .step-label{
@@ -271,7 +268,7 @@ gtag('config', 'G-1MKV51FP6F');
   .results[hidden]{display:none}
   .result-head{margin-bottom:18px}
   .result-head .kicker{font-size:13px; font-weight:700; letter-spacing:.14em; color:var(--coral-dark); margin:0 0 8px}
-  .result-head h2{margin:0 0 10px; font-size:clamp(24px,4vw,30px)}
+  .result-head h2{margin:0 0 10px; font-size:clamp(24px,4vw,30px); font-weight:800}
   .result-head h2 strong{color:var(--coral-dark)}
   .cond{display:flex; flex-wrap:wrap; gap:7px; margin:0}
   .chip{
@@ -290,7 +287,7 @@ gtag('config', 'G-1MKV51FP6F');
   }
   @keyframes rise{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
   .card-top{display:flex; align-items:center; gap:10px; margin-bottom:8px}
-  .idx{font-family:"Noto Serif KR",serif; font-size:13px; font-weight:700; color:#B9AC92; letter-spacing:.08em}
+  .idx{font-family:inherit; font-size:12.5px; font-weight:800; color:#B9AC92; letter-spacing:.12em}
   .badge{
     margin-left:auto; padding:4px 10px; border-radius:999px;
     font-size:12px; font-weight:800; letter-spacing:.02em;
@@ -298,7 +295,7 @@ gtag('config', 'G-1MKV51FP6F');
   }
   .badge.refund{background:var(--coral-soft); color:var(--coral-dark)}
   .badge.local{background:#F5EFE0; color:#8A6A2F}
-  .card h3{margin:0 0 6px; font-size:22px}
+  .card h3{margin:0 0 6px; font-size:21px; font-weight:800; letter-spacing:-.02em}
   .who{margin:0 0 14px; font-size:15px; color:var(--muted)}
   .benefit{
     background:var(--green-soft);
@@ -336,7 +333,7 @@ gtag('config', 'G-1MKV51FP6F');
 
   /* upcoming */
   .upcoming{margin:26px 0 0; padding:20px 22px; background:#F6F2E7; border:1px dashed #DCD0B8; border-radius:16px}
-  .upcoming h3{margin:0 0 6px; font-size:18px}
+  .upcoming h3{margin:0 0 6px; font-size:18px; font-weight:800}
   .upcoming p{margin:0 0 10px; font-size:14.5px; color:var(--muted)}
   .upcoming ul{margin:0; padding:0; list-style:none; display:grid; gap:7px}
   .upcoming li{font-size:15.5px; color:#4A4740}
@@ -350,7 +347,7 @@ gtag('config', 'G-1MKV51FP6F');
 
   /* ---------- CPA ---------- */
   .section-title{display:flex; align-items:baseline; gap:10px; margin:44px 0 6px}
-  .section-title h2{margin:0; font-size:23px}
+  .section-title h2{margin:0; font-size:23px; font-weight:800}
   .section-title .tag{
     font-size:11.5px; font-weight:800; letter-spacing:.06em; color:#8A8378;
     border:1px solid #D9D0BE; border-radius:999px; padding:3px 9px;
@@ -363,7 +360,7 @@ gtag('config', 'G-1MKV51FP6F');
     padding:18px 17px 16px;
   }
   .cpa .mini{font-size:11.5px; font-weight:800; letter-spacing:.05em; color:var(--coral-dark); margin-bottom:6px}
-  .cpa h3{margin:0 0 7px; font-size:17.5px; line-height:1.4}
+  .cpa h3{margin:0 0 7px; font-size:17.5px; line-height:1.4; font-weight:800; letter-spacing:-.02em}
   .cpa p{margin:0 0 14px; font-size:14.5px; line-height:1.6; color:var(--muted)}
   .cpa .btn{
     margin-top:auto; display:block; text-align:center;
@@ -380,7 +377,7 @@ gtag('config', 'G-1MKV51FP6F');
     margin-top:16px; padding:20px 22px;
     background:#fff; border:1px solid var(--line); border-radius:16px;
   }
-  .coupang h3{margin:0 0 4px; font-size:18px}
+  .coupang h3{margin:0 0 4px; font-size:18px; font-weight:800}
   .coupang .sub{margin:0 0 12px; font-size:14.5px; color:var(--muted)}
   .pills{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px}
   .pill{
@@ -404,7 +401,7 @@ gtag('config', 'G-1MKV51FP6F');
 
   /* ---------- faq / note / footer ---------- */
   .faq{padding-top:52px}
-  .faq h2{font-size:25px; margin:0 0 6px}
+  .faq h2{font-size:25px; margin:0 0 6px; font-weight:800}
   .faq .sub{margin:0 0 14px; font-size:15px; color:var(--muted)}
   .faq details{border-bottom:1px solid var(--line)}
   .faq details:first-of-type{border-top:1px solid var(--line)}
@@ -415,7 +412,7 @@ gtag('config', 'G-1MKV51FP6F');
   .faq summary::-webkit-details-marker{display:none}
   .faq summary::after{
     content:"+"; position:absolute; right:6px; top:50%; transform:translateY(-50%);
-    font-family:"Noto Serif KR",serif; font-size:24px; font-weight:600; color:var(--coral);
+    font-family:inherit; font-size:24px; font-weight:700; color:var(--coral);
     line-height:1;
   }
   .faq details[open] summary::after{content:"−"}
@@ -428,7 +425,7 @@ gtag('config', 'G-1MKV51FP6F');
     margin:36px 0 0; padding:20px 22px; border-radius:16px;
     background:var(--green); color:#F3F1E8;
   }
-  .tipbox h3{color:#fff; margin:0 0 6px; font-size:18px}
+  .tipbox h3{color:#fff; margin:0 0 6px; font-size:18px; font-weight:800}
   .tipbox p{margin:0; font-size:15.5px; line-height:1.7}
   .tipbox a{color:#FFD9CB; font-weight:700}
 
