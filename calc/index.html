@@ -296,7 +296,7 @@ gtag('config', 'G-1MKV51FP6F');
   .badge.refund{background:var(--coral-soft); color:var(--coral-dark)}
   .badge.local{background:#F5EFE0; color:#8A6A2F}
   .card h3{margin:0 0 6px; font-size:21px; font-weight:800; letter-spacing:-.02em}
-  .who{margin:0 0 14px; font-size:15px; color:var(--muted)}
+  .who{margin:0 0 14px; font-size:15.5px; color:var(--muted)}
   .benefit{
     background:var(--green-soft);
     border-radius:12px;
@@ -387,7 +387,6 @@ gtag('config', 'G-1MKV51FP6F');
     font-size:15px; font-weight:800; text-decoration:none;
     border:1px solid #F3CFC3;
   }
-  .pill::after{content:"↗"; font-size:12px}
   .pill:hover{background:var(--coral); color:#fff; border-color:var(--coral)}
   .disclosure{margin:0; font-size:12.5px; line-height:1.6; color:#948B7B}
 
@@ -429,7 +428,7 @@ gtag('config', 'G-1MKV51FP6F');
   .tipbox p{margin:0; font-size:15.5px; line-height:1.7}
   .tipbox a{color:#FFD9CB; font-weight:700}
 
-  .disclaimer{margin:36px 0 0; padding:22px 0 0; border-top:1px solid var(--line); font-size:13.5px; color:var(--muted); line-height:1.7}
+  .disclaimer{margin:36px 0 0; padding:22px 0 0; font-size:13.5px; color:var(--muted); line-height:1.7}
   .disclaimer b{color:#5C574C}
   footer{margin-top:26px; padding:26px 0 40px; border-top:1px solid var(--line); font-size:13px; color:var(--muted)}
   footer .wrap{display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center}
@@ -664,6 +663,7 @@ const AGES = { "60": 62, "65": 70, "75": 78 };
 const ITEMS = [
   {
     cat: "health",
+    minAge: 60,
     badge: "환급",
     badgeClass: "refund",
     title: "건강보험 본인부담상한제 환급금",
@@ -682,6 +682,7 @@ const ITEMS = [
   },
   {
     cat: "health",
+    minAge: 60,
     badge: "무료",
     title: "치매 조기검진 (치매안심센터)",
     who: "만 60세 이상, 아직 치매·경도인지장애 진단을 받지 않은 분",
@@ -699,6 +700,7 @@ const ITEMS = [
   },
   {
     cat: "health",
+    minAge: 65,
     badge: "무료",
     title: "국가건강검진",
     who: "만 65세 이상 건강보험 가입자·피부양자",
@@ -716,6 +718,7 @@ const ITEMS = [
 
   {
     cat: "dental",
+    minAge: 65,
     badge: "건강보험",
     title: "임플란트·틀니 건강보험 적용",
     who: "만 65세 이상 건강보험 가입자·피부양자",
@@ -734,6 +737,7 @@ const ITEMS = [
   },
   {
     cat: "dental",
+    minAge: 65,
     badge: "지자체",
     badgeClass: "local",
     title: "보청기·안경 구입비 지원",
@@ -753,6 +757,7 @@ const ITEMS = [
 
   {
     cat: "living",
+    minAge: 65,
     badge: "지원금",
     title: "기초연금",
     who: "만 65세 이상, 소득인정액이 선정기준액 이하인 어르신",
@@ -770,6 +775,7 @@ const ITEMS = [
   },
   {
     cat: "living",
+    minAge: 65,
     badge: "활동비",
     title: "노인일자리 및 사회활동",
     who: "만 65세 이상 (일부 유형은 만 60세 이상), 기초연금 수급자 우대",
@@ -787,6 +793,7 @@ const ITEMS = [
   },
   {
     cat: "living",
+    minAge: 65,
     badge: "할인",
     title: "경로우대 (지하철·기차·공공시설)",
     who: "만 65세 이상",
@@ -803,6 +810,7 @@ const ITEMS = [
   },
   {
     cat: "living",
+    minAge: 65,
     badge: "지원금",
     lowOnly: true,
     title: "에너지바우처",
@@ -822,6 +830,7 @@ const ITEMS = [
 
   {
     cat: "housing",
+    minAge: 60,
     badge: "지원금",
     lowOnly: true,
     title: "주거급여 (월세·집수리)",
@@ -857,6 +866,7 @@ const ITEMS = [
   },
   {
     cat: "housing",
+    minAge: 65,
     badge: "임대",
     lowOnly: true,
     title: "고령자복지주택",
