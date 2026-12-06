@@ -106,7 +106,7 @@ gtag('config', 'G-1MKV51FP6F');
 
 <style>
   :root{
-    --ivory:#FBF7EF;
+    --ivory:#F6F3EC;
     --paper:#FFFDF8;
     --ink:#1E2A24;
     --body:#34332D;
@@ -134,7 +134,14 @@ gtag('config', 'G-1MKV51FP6F');
   }
   h1,h2,h3{color:var(--ink); font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif; font-weight:800; letter-spacing:-.03em; line-height:1.3}
   a{color:var(--green-2)}
-  .wrap{max-width:780px; margin:0 auto; padding:0 20px}
+  ul,ol{list-style:none; margin:0; padding:0}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 20px}
+  .shell{
+    max-width:1180px; margin:0 auto; padding:0 20px 8px;
+    display:grid; grid-template-columns:minmax(0,1fr) 316px; gap:0 40px;
+    align-items:start;
+  }
+  .col-main{min-width:0}
   .skip{position:absolute; left:-9999px}
   .skip:focus{left:12px; top:12px; background:#fff; padding:10px 14px; border-radius:8px; z-index:50}
 
@@ -349,7 +356,7 @@ gtag('config', 'G-1MKV51FP6F');
   }
   .empty b{display:block; color:var(--ink); font-size:18px; margin-bottom:6px}
 
-  /* ---------- CPA ---------- */
+  /* ---------- section headings ---------- */
   .section-title{display:flex; align-items:baseline; gap:10px; margin:44px 0 6px}
   .section-title h2{margin:0; font-size:23px; font-weight:800}
   .section-title .tag{
@@ -357,6 +364,8 @@ gtag('config', 'G-1MKV51FP6F');
     border:1px solid #D9D0BE; border-radius:999px; padding:3px 9px;
   }
   .section-sub{margin:0 0 16px; font-size:15px; color:var(--muted)}
+
+  /* ---------- CPA ---------- */
   .cpa-grid{display:grid; gap:12px; grid-template-columns:repeat(3,minmax(0,1fr))}
   .cpa{
     display:flex; flex-direction:column;
@@ -438,6 +447,141 @@ gtag('config', 'G-1MKV51FP6F');
   footer .wrap{display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center}
   footer a{color:var(--green-2); text-decoration:none; font-weight:700}
 
+  /* ---------- sidebar ---------- */
+  .sidebar{padding-top:34px; display:flex; flex-direction:column; gap:14px}
+  .sb{
+    position:relative; display:block; overflow:hidden;
+    background:var(--paper); border:1px solid var(--line); border-radius:16px;
+    color:var(--body); text-decoration:none;
+    box-shadow:0 8px 20px rgba(34,72,59,.05);
+    transition:transform .16s, box-shadow .16s, border-color .16s;
+  }
+  .sb:hover{transform:translateY(-2px); box-shadow:0 14px 28px rgba(34,72,59,.10); border-color:#D5C9B0}
+  .sb:focus-visible{outline:3px solid rgba(221,95,66,.35); outline-offset:2px}
+  .sb-kicker{display:block; font-size:10.5px; font-weight:800; letter-spacing:.11em; color:var(--muted); line-height:1.35}
+  .sb .t{display:block; font-size:15.5px; font-weight:800; color:var(--ink); line-height:1.46; letter-spacing:-.02em}
+  .sb .d{display:block; margin-top:6px; font-size:13px; color:var(--muted); line-height:1.58}
+  .sb .u{
+    display:flex; align-items:baseline; justify-content:space-between; gap:8px;
+    margin-top:11px; padding-top:9px; border-top:1px dashed var(--line);
+    font-size:11.5px; color:#9A9181; letter-spacing:.02em;
+  }
+  .sb .u b{color:var(--green-2); font-weight:800; font-size:12px; white-space:nowrap}
+  .sb-head{display:flex; align-items:center; gap:9px; margin-bottom:9px}
+  .sb-mark{
+    flex:0 0 auto; width:34px; height:34px; border-radius:10px;
+    display:grid; place-items:center;
+    background:var(--green-soft); color:var(--green);
+    font-size:14px; font-weight:800; letter-spacing:-.02em;
+  }
+  .sb-mark.naver{background:#E8F8EF; color:#04A34B}
+  .sb-mark.shop{background:var(--coral-soft); color:var(--coral-dark); font-size:15px}
+
+  /* sidebar · 시니어 광고 (관심 분야에 따라 내용이 바뀜) */
+  .sb-ad{
+    border:0; color:#F4F7F2;
+    background:linear-gradient(155deg,#2E6450 0%,#1F4438 56%,#17352C 100%);
+  }
+  .sb-ad[data-ad="health"]{background:linear-gradient(155deg,#2C6A55 0%,#173F32 56%,#12332A 100%)}
+  .sb-ad[data-ad="dental"]{background:linear-gradient(155deg,#2C5566 0%,#183442 56%,#132F3C 100%)}
+  .sb-ad[data-ad="living"]{background:linear-gradient(155deg,#3E6B44 0%,#234A2D 56%,#1B3A24 100%)}
+  .sb-ad::after{
+    content:""; position:absolute; right:-76px; top:-84px; width:210px; height:210px;
+    border-radius:50%;
+    background:radial-gradient(circle at center, rgba(221,95,66,.36), rgba(221,95,66,0) 68%);
+    pointer-events:none;
+  }
+  .sb-ad .in{position:relative; display:block; padding:20px 18px 18px}
+  .sb-ad .kicker{display:block; font-size:10.5px; font-weight:800; letter-spacing:.11em; color:#A9D2BC; margin-bottom:9px}
+  .sb-ad .title{
+    display:block; margin:0 0 13px;
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:21px; font-weight:800; line-height:1.36; letter-spacing:-.025em; color:#fff;
+  }
+  .sb-ad .title em{
+    font-style:normal; color:#FFB9A4;
+    background-image:linear-gradient(to top, rgba(221,95,66,.34) 0, rgba(221,95,66,.34) .32em, transparent .32em);
+    -webkit-box-decoration-break:clone; box-decoration-break:clone;
+  }
+  .sb-ad .list{display:grid; gap:6px; margin:0 0 16px; font-size:13px; color:#D4E2D8; line-height:1.5}
+  .sb-ad .list span{position:relative; display:block; padding-left:13px}
+  .sb-ad .list span::before{content:""; position:absolute; left:1px; top:.55em; width:5px; height:5px; border-radius:50%; background:#8CC2A2}
+  .sb-ad .sb-cta{
+    display:flex; align-items:center; justify-content:center; gap:6px;
+    padding:11px 12px; border-radius:10px;
+    background:#fff; color:#1F4438; font-size:14.5px; font-weight:800;
+  }
+  .sb-ad .sb-cta b{font-weight:800; color:var(--coral-dark)}
+
+  /* sidebar · 경제 블로그 배너 */
+  .sb-blog::before{content:""; display:block; height:4px; background:linear-gradient(90deg,#22483B,#6E9C7F)}
+  .sb-blog.naver::before{background:linear-gradient(90deg,#03C75A,#8BE0B0)}
+  .sb-blog .in{display:block; padding:16px 16px 15px}
+
+  /* sidebar · 제휴 배너 */
+  .sb-affil{padding:16px 16px 15px}
+  .aff-main{
+    display:flex; align-items:center; justify-content:space-between; gap:8px;
+    margin-top:12px; padding:11px 13px; border-radius:10px;
+    background:var(--green); color:#fff; text-decoration:none;
+    font-size:14.5px; font-weight:800;
+    transition:background .15s;
+  }
+  .aff-main:hover{background:#1B3A2F}
+  .aff-sub{
+    display:block; margin-top:8px; padding:10px 12px; border-radius:10px; text-align:center;
+    background:#fff; border:1px solid #F1D2C6; color:var(--coral-dark);
+    text-decoration:none; font-size:13.5px; font-weight:800;
+    transition:background .15s;
+  }
+  .aff-sub:hover{background:var(--coral-soft)}
+  .sb-affil .disclosure{margin:10px 0 0; font-size:11.5px; line-height:1.55; color:#9A9181}
+  .sb-note{margin:2px 2px 0; font-size:11.5px; line-height:1.55; color:#A39A89}
+
+  /* ---------- main bottom promo ---------- */
+  .promo{padding-top:52px}
+  .promo .section-title{margin-top:0}
+  .promo-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:16px}
+  .pc{
+    position:relative; display:flex; flex-direction:column; overflow:hidden;
+    background:var(--paper); border:1px solid var(--line); border-radius:18px;
+    padding:20px 18px 17px; text-decoration:none; color:inherit;
+    box-shadow:0 10px 24px rgba(34,72,59,.06);
+    transition:transform .16s, box-shadow .16s, border-color .16s;
+  }
+  .pc:hover{transform:translateY(-3px); box-shadow:0 16px 32px rgba(34,72,59,.12); border-color:#D5C9B0}
+  .pc:focus-visible{outline:3px solid rgba(221,95,66,.35); outline-offset:2px}
+  .pc::before{content:""; position:absolute; left:0; right:0; top:0; height:4px; background:linear-gradient(90deg,#254E40,#6E9C7F)}
+  .pc.coupang::before{background:linear-gradient(90deg,#DD5F42,#EEA98F)}
+  .pc-top{display:flex; align-items:center; gap:10px; margin:2px 0 13px}
+  .pc-ico{
+    flex:0 0 auto; width:38px; height:38px; border-radius:11px;
+    display:grid; place-items:center;
+    background:var(--green-soft); color:var(--green);
+  }
+  .pc-ico svg{width:21px; height:21px}
+  .pc.coupang .pc-ico{background:var(--coral-soft); color:var(--coral-dark)}
+  .pc-cat{display:block; font-size:10.5px; font-weight:800; letter-spacing:.1em; color:var(--muted); line-height:1.3}
+  .pc-brand{display:block; margin-top:2px; font-size:12.5px; font-weight:800; color:var(--green-2); line-height:1.35}
+  .pc.coupang .pc-brand{color:var(--coral-dark)}
+  .pc h3{margin:0 0 7px; font-size:18.5px; line-height:1.4; font-weight:800; letter-spacing:-.025em}
+  .pc p{margin:0 0 16px; font-size:14px; line-height:1.62; color:var(--muted)}
+  .pc-cta{
+    margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:8px;
+    padding-top:12px; border-top:1px dashed var(--line);
+    font-size:14.5px; font-weight:800; color:var(--green);
+  }
+  .pc-cta .ar{color:var(--coral-dark); font-size:15px; transition:transform .15s}
+  .pc:hover .pc-cta .ar{transform:translateX(4px)}
+  .pc.coupang .pc-cta{color:var(--coral-dark)}
+  .promo-note{margin:13px 0 0; font-size:12.5px; line-height:1.62; color:#948B7B}
+
+  @media (max-width:959px){
+    .shell{grid-template-columns:minmax(0,1fr); gap:0; padding-bottom:0}
+    .sidebar{padding-top:36px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px}
+    .sb-note{grid-column:1 / -1}
+  }
+
   @media (max-width:640px){
     body{font-size:17px}
     .hero{padding:40px 0 28px}
@@ -459,6 +603,10 @@ gtag('config', 'G-1MKV51FP6F');
     .result-head h2{font-size:23px}
     .faq summary{font-size:17px}
     .coupang{padding:18px 16px}
+    .sidebar{grid-template-columns:minmax(0,1fr); padding-top:30px}
+    .promo-grid{grid-template-columns:minmax(0,1fr)}
+    .promo{padding-top:40px}
+    .pc h3{font-size:18px}
   }
   @media (prefers-reduced-motion:reduce){
     *{animation:none !important; transition:none !important; scroll-behavior:auto !important}
@@ -472,7 +620,7 @@ gtag('config', 'G-1MKV51FP6F');
   <div class="wrap">
     <p class="eyebrow">2026 시니어 생활비 사전</p>
     <h1><span class="l1">부모님이 <em>몰라서 못 받는</em></span> <span class="l2">지원금·환급금, <span class="keep">1분이면 확인</span></span></h1>
-    <p class="lede">기초연금부터 건강보험 환급금, 임플란트·보청기까지. 나이와 가구 형태만 고르면 2026년 기준으로 내 조건에 맞는 항목만 골라 드려요. 자녀분이 부모님 대신 확인해도 됩니다.</p>
+    <p class="lede">기초연금부터 건강보험 환급금, 임플란트·보청기까지 한자리에 모았어요.<br>나이와 가구 형태만 고르면 2026년 기준으로 내 조건에 맞는 항목만 골라 드립니다.<br>부모님 대신 자녀가 확인해도 괜찮아요.</p>
     <ul class="hero-meta">
       <li>만 60세 이상</li>
       <li>2026년 공식 기준</li>
@@ -481,8 +629,9 @@ gtag('config', 'G-1MKV51FP6F');
   </div>
 </header>
 
-<main>
-  <section class="calc wrap" id="calc" aria-labelledby="calc-title">
+<div class="shell">
+<main class="col-main">
+  <section class="calc" id="calc" aria-labelledby="calc-title">
     <div class="panel">
       <div class="calc-head">
         <span class="step-count">3단계 · 약 1분</span>
@@ -511,7 +660,7 @@ gtag('config', 'G-1MKV51FP6F');
 
       <div class="step">
         <p class="step-label"><span class="num">3</span>관심 분야 <span style="font-weight:600; font-size:14px; color:var(--muted)">(복수 선택)</span></p>
-        <p class="hint">궁금한 것만 남겨도 되고, 전부 골라도 됩니다.</p>
+        <p class="hint">궁금한 것만 남겨도 되고, 전부 골라도 돼요.</p>
         <div class="options cats" role="group" aria-label="관심 분야 선택">
           <button type="button" class="opt cat" data-group="cat" data-value="health" aria-pressed="true"><span class="ico" aria-hidden="true">🏥</span>병원비·건강<span class="check" aria-hidden="true"></span></button>
           <button type="button" class="opt cat" data-group="cat" data-value="dental" aria-pressed="true"><span class="ico" aria-hidden="true">🦷</span>치과·보청기<span class="check" aria-hidden="true"></span></button>
@@ -526,7 +675,7 @@ gtag('config', 'G-1MKV51FP6F');
     </div>
   </section>
 
-  <section class="results wrap" id="results" hidden aria-live="polite" aria-labelledby="result-title">
+  <section class="results" id="results" hidden aria-live="polite" aria-labelledby="result-title">
     <div class="result-head">
       <p class="kicker">조회 결과</p>
       <h2 id="result-title">내 조건에 맞는 지원 <strong id="count">0</strong>가지</h2>
@@ -547,7 +696,7 @@ gtag('config', 'G-1MKV51FP6F');
 
     <div class="coupang">
       <h3>이런 것도 함께 많이 찾아요</h3>
-      <p class="sub">부모님 건강과 집안 살림에 자주 나오는 품목으로 바로 이동합니다.</p>
+      <p class="sub">부모님 건강과 집안 살림에 자주 나오는 품목이에요.<br>누르면 쿠팡에서 가격과 후기를 바로 볼 수 있습니다.</p>
       <div class="pills">
         <a class="pill" href="https://link.coupang.com/a/je0xUfPtcW" target="_blank" rel="sponsored noopener noreferrer" data-coupang="침향환">침향환</a>
         <a class="pill" href="https://link.coupang.com/a/je0xUigW1A" target="_blank" rel="sponsored noopener noreferrer" data-coupang="무릎보호대">무릎보호대</a>
@@ -560,19 +709,78 @@ gtag('config', 'G-1MKV51FP6F');
 
     <div class="tipbox">
       <h3>한 번에 전체 목록을 보고 싶다면</h3>
-      <p>복지로의 ‘복지멤버십’에 신청해 두면 내 소득·재산 기준으로 받을 수 있는 복지서비스를 모아서 안내받을 수 있어요. <a href="https://www.bokjiro.go.kr" target="_blank" rel="noopener noreferrer">복지로에서 확인하기 ↗</a></p>
+      <p>복지로의 ‘복지멤버십’에 신청해 두면 내 소득·재산 기준으로 받을 수 있는 복지서비스를 모아서 안내받을 수 있어요.<br><a href="https://www.bokjiro.go.kr" target="_blank" rel="noopener noreferrer">복지로에서 확인하기 ↗</a></p>
     </div>
   </section>
 
-  <section class="faq wrap" aria-labelledby="faq-title">
+  <section class="promo" aria-labelledby="promo-title">
+    <div class="section-title">
+      <h2 id="promo-title">시니어라면 함께 챙기면 좋은 것</h2>
+      <span class="tag">광고·제휴</span>
+    </div>
+    <p class="section-sub">지원금만으로 모자랄 때가 있죠.<br>생활비와 건강 부담을 줄여 주는 상담과 생활템을 모았어요.</p>
+
+    <div class="promo-grid">
+      <a class="pc" href="https://dbdbdeep.com/ma/link.php?lncd=S00282606BC06119165J" target="_blank" rel="sponsored noopener noreferrer" data-promo="the_reborn">
+        <span class="pc-top">
+          <span class="pc-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.6 12 4l8 6.6"/><path d="M6 9.6V20h12V9.6"/><path d="M10 20v-4.8h4V20"/></svg>
+          </span>
+          <span>
+            <span class="pc-cat">가전 결합 상조</span>
+            <span class="pc-brand">더리본 · 시니어 맞춤 상담</span>
+          </span>
+        </span>
+        <h3>가전과 상조를 한 번에, 무료 상담</h3>
+        <p>필요한 가전과 상조 조건을 따로 알아보기 번거롭죠.<br>상담 한 번으로 내 형편에 맞는 조건을 확인해 보세요.</p>
+        <span class="pc-cta">무료 상담 신청 <span class="ar" aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="pc" href="https://dbdbdeep.com/ma/link.php?lncd=S00282504RC06119176C" target="_blank" rel="sponsored noopener noreferrer" data-promo="telmon_golf">
+        <span class="pc-top">
+          <span class="pc-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20.5V3.5"/><path d="M8 4h8.5l-2.6 3.4 2.6 3.4H8"/><path d="M4.5 20.5h7"/></svg>
+          </span>
+          <span>
+            <span class="pc-cat">5060 파크골프</span>
+            <span class="pc-brand">텔몬파크골프홈</span>
+          </span>
+        </span>
+        <h3>집 근처에서 시작하는 파크골프</h3>
+        <p>장비도 레슨도 처음이라면 인원과 일정만 알려 주세요.<br>가까운 파크골프장과 이용 조건을 한 번에 안내받을 수 있어요.</p>
+        <span class="pc-cta">이용 조건 확인 <span class="ar" aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="pc coupang" href="https://link.coupang.com/a/je0xUfPtcW" target="_blank" rel="sponsored noopener noreferrer" data-coupang="침향환" data-promo="coupang_health">
+        <span class="pc-top">
+          <span class="pc-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7.5h12l1.2 12.5H4.8L6 7.5Z"/><path d="M9 7.5V6a3 3 0 0 1 6 0v1.5"/></svg>
+          </span>
+          <span>
+            <span class="pc-cat">쿠팡 파트너스</span>
+            <span class="pc-brand">부모님 건강·효도템</span>
+          </span>
+        </span>
+        <h3>부모님께 자주 사 드리는 건강템</h3>
+        <p>침향환처럼 건강 챙길 때 많이 찾는 품목이에요.<br>쿠팡에서 가격과 후기를 바로 비교해 보세요.</p>
+        <span class="pc-cta">쿠팡에서 보기 <span class="ar" aria-hidden="true">→</span></span>
+      </a>
+    </div>
+
+    <p class="promo-note">위 3개 영역은 광고·제휴 링크입니다.<br>상담을 받거나 상품을 구매하면 이 사이트가 일정액의 수수료를 받을 수 있고, 이용 조건과 금액은 해당 업체 안내를 따릅니다.</p>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-title">
     <h2 id="faq-title">자주 묻는 질문</h2>
     <p class="sub">조회 전에 가장 많이 헷갈려 하는 다섯 가지예요.</p>
 
     <details>
       <summary>2026년 기초연금은 소득이 얼마 이하여야 받을 수 있나요?</summary>
       <div class="a">
-        <p>2026년 선정기준액은 단독가구 월 소득인정액 <b>247만 원</b>, 부부가구 <b>395만 2,000원</b>이에요. 소득인정액은 월 소득과 재산을 소득으로 환산한 금액을 더한 값이라, 월급만 보고 판단하면 안 됩니다.</p>
-        <p>기준 이하라면 단독가구는 월 최대 349,700원, 부부가 모두 받으면 두 분 합쳐 월 최대 559,520원(각 279,760원)을 받아요. 국민연금을 많이 받으면 일부 깎일 수 있어요.</p>
+        <p>2026년 선정기준액은 단독가구 월 소득인정액 <b>247만 원</b>, 부부가구 <b>395만 2,000원</b>이에요.</p>
+        <p>소득인정액은 월 소득에 재산을 소득으로 환산한 금액을 더한 값이라, 월급만 보고 판단하면 안 됩니다.</p>
+        <p>기준 이하라면 단독가구는 월 최대 349,700원, 부부가 모두 받으면 두 분 합쳐 월 최대 559,520원(각 279,760원)을 받아요.</p>
+        <p>국민연금을 많이 받으면 일부 깎일 수 있다는 점도 기억해 두세요.</p>
         <p class="src">근거: 보건복지부 고시 제2026-156호, 정부24 기초연금 안내</p>
       </div>
     </details>
@@ -580,8 +788,10 @@ gtag('config', 'G-1MKV51FP6F');
     <details>
       <summary>건강보험 본인부담상한제 환급금은 언제, 어떻게 받나요?</summary>
       <div class="a">
-        <p>진료한 다음 해 8월경 국민건강보험공단이 안내문을 보내고, 본인 명의 계좌를 신청하면 들어와요. 공단 홈페이지나 ‘The건강보험’ 앱에서 미지급 초과금을 조회할 수 있고, 전화(1577-1000)로도 확인됩니다.</p>
-        <p>2026년 상한액은 1분위 90만 원부터 10분위 843만 원까지예요. 안내문을 받고도 신청하지 않으면 3년 뒤에는 소멸되니 미루지 마세요.</p>
+        <p>진료한 다음 해 8월경 국민건강보험공단이 안내문을 보내고, 본인 명의 계좌를 신청하면 들어와요.</p>
+        <p>공단 홈페이지나 ‘The건강보험’ 앱에서 미지급 초과금을 조회할 수 있고, 전화(1577-1000)로도 확인됩니다.</p>
+        <p>2026년 상한액은 1분위 90만 원부터 10분위 843만 원까지예요.</p>
+        <p>안내문을 받고도 신청하지 않으면 3년 뒤에는 소멸되니 미루지 마세요.</p>
         <p class="src">근거: 국민건강보험법 제44조, 2026년도 본인부담상한액 안내</p>
       </div>
     </details>
@@ -589,8 +799,10 @@ gtag('config', 'G-1MKV51FP6F');
     <details>
       <summary>임플란트와 틀니는 몇 개까지, 얼마를 내나요?</summary>
       <div class="a">
-        <p>만 65세 이상이면 임플란트는 1인당 <b>평생 2개</b>까지, 틀니는 같은 부위에 <b>7년에 1회</b> 건강보험이 적용돼요. 본인부담은 급여비용의 30%이고, 차상위·의료급여는 5~20%로 더 낮습니다.</p>
-        <p>2027년 1월부터는 치아가 하나도 없는 완전 무치악도 임플란트 2개(본인부담 30%)가 적용될 예정이에요. 다만 이미 보험 틀니를 받았다면 7년이 지나야 합니다.</p>
+        <p>만 65세 이상이면 임플란트는 1인당 <b>평생 2개</b>까지, 틀니는 같은 부위에 <b>7년에 1회</b> 건강보험이 적용돼요.</p>
+        <p>본인부담은 급여비용의 30%이고, 차상위·의료급여는 5~20%로 더 낮습니다.</p>
+        <p>2027년 1월부터는 치아가 하나도 없는 완전 무치악도 임플란트 2개(본인부담 30%)가 적용될 예정이에요.</p>
+        <p>이미 보험 틀니를 받았다면 7년이 지나야 한다는 조건도 있어요.</p>
         <p class="src">근거: 국민건강보험법 시행령 별표 2, 건강보험심사평가원 고시 제2025-23호</p>
       </div>
     </details>
@@ -598,8 +810,10 @@ gtag('config', 'G-1MKV51FP6F');
     <details>
       <summary>보청기 지원은 국가에서 주나요?</summary>
       <div class="a">
-        <p>청각장애로 등록된 분은 건강보험 보청기 급여(기준액 131만 원)를 받을 수 있어요. 등록 기준에 못 미치는 노인성 난청은 국가 공통 지원이 아니라 <b>사는 시·군·구 조례</b>에 따라 달라집니다.</p>
-        <p>65세 이상 기초연금·기초생활 수급자를 대상으로 최대 111만~117만 9,000원을 지원하는 지자체가 많아요. 지원 결정을 먼저 받고 그 뒤에 사야 하니 주민센터에 순서를 확인하세요.</p>
+        <p>청각장애로 등록된 분은 건강보험 보청기 급여(기준액 131만 원)를 받을 수 있어요.</p>
+        <p>등록 기준에 못 미치는 노인성 난청은 국가 공통 지원이 아니라 <b>사는 시·군·구 조례</b>에 따라 달라집니다.</p>
+        <p>65세 이상 기초연금·기초생활 수급자를 대상으로 최대 111만~117만 9,000원을 지원하는 지자체가 많아요.</p>
+        <p>지원 결정을 먼저 받고 그 뒤에 사야 하니 주민센터에 순서를 확인하세요.</p>
         <p class="src">근거: 국민건강보험법 시행규칙 별표 7, 지자체 보청기 지원 조례</p>
       </div>
     </details>
@@ -607,18 +821,77 @@ gtag('config', 'G-1MKV51FP6F');
     <details>
       <summary>자녀가 부모님 대신 신청할 수 있나요?</summary>
       <div class="a">
-        <p>복지로 온라인 신청은 대부분 본인 인증이 필요해요. 대신 부모님 신분증과 위임장을 챙겨 주민센터를 방문하면 대리 신청이 되는 경우가 많습니다.</p>
-        <p>제도마다 규정이 다르니 방문 전에 주민센터나 보건복지상담센터(129)로 한 번 확인하는 게 확실해요. 부모님과 함께라면 더 간단합니다.</p>
+        <p>복지로 온라인 신청은 대부분 본인 인증이 필요해요.</p>
+        <p>대신 부모님 신분증과 위임장을 챙겨 주민센터를 방문하면 대리 신청이 되는 경우가 많습니다.</p>
+        <p>제도마다 규정이 다르니 방문 전에 주민센터나 보건복지상담센터(129)로 한 번 확인하는 게 확실해요.</p>
+        <p>부모님과 함께 가면 더 간단하죠.</p>
         <p class="src">근거: 복지로 신청 안내, 지자체 대리 신청 규정</p>
       </div>
     </details>
 
     <div class="disclaimer">
-      <p><b>기준 안내</b> 이 페이지의 금액과 조건은 2026년 12월 기준 보건복지부, 국민건강보험공단, 복지로, 한국주택금융공사, 한국에너지공단의 공개 자료를 정리한 것이에요. 실제 수급 여부와 금액은 개인의 소득·재산·건강 상태와 지자체 조례에 따라 달라지며, 최종 확인은 각 기관에 문의해 주세요.</p>
-      <p>이 페이지는 정부 공식 사이트가 아닌 정보 안내 페이지이며, 어떤 지원금도 대신 신청해 드리지 않습니다. 개인정보를 입력받지 않고, 조회 내용은 브라우저 안에서만 계산됩니다.</p>
+      <p><b>기준 안내</b> 이 페이지의 금액과 조건은 2026년 12월 기준 보건복지부, 국민건강보험공단, 복지로, 한국주택금융공사, 한국에너지공단의 공개 자료를 정리한 것이에요.</p>
+      <p>실제 수급 여부와 금액은 개인의 소득·재산·건강 상태와 지자체 조례에 따라 달라집니다.</p>
+      <p>최종 확인은 각 기관에 문의해 주세요.</p>
+      <p>이 페이지는 정부 공식 사이트가 아닌 정보 안내 페이지이고, 어떤 지원금도 대신 신청해 드리지 않습니다.</p>
+      <p>개인정보를 입력받지 않고, 조회 내용은 브라우저 안에서만 계산돼요.</p>
     </div>
   </section>
 </main>
+
+<aside class="sidebar" aria-label="추천 정보와 광고·제휴 배너">
+  <a class="sb sb-ad" id="sb-ad" data-ad="housing" href="https://dbdbdeep.com/ma/link.php?lncd=S00282606BC06119165J" target="_blank" rel="sponsored noopener noreferrer" data-promo="sidebar_all">
+    <span class="in">
+      <span class="kicker">시니어 맞춤 상담 · 광고</span>
+      <span class="title">노후 준비,<br><em>상담 한 번</em>으로 정리</span>
+      <span class="list">
+        <span>가전과 상조를 함께 상담</span>
+        <span>시니어 가구에 맞춘 조건</span>
+        <span>상담 신청은 비용 없이</span>
+      </span>
+      <span class="sb-cta">무료 상담 신청하기 <b aria-hidden="true">→</b></span>
+    </span>
+  </a>
+
+  <a class="sb sb-blog" href="https://www.infotoday.kr/" target="_blank" rel="noopener noreferrer">
+    <span class="in">
+      <span class="sb-head">
+        <span class="sb-mark" aria-hidden="true">인</span>
+        <span class="sb-kicker">블로그스팟 · 경제</span>
+      </span>
+      <span class="t">돈 주는 정부 지원금,<br>재테크 가이드</span>
+      <span class="d">놓치기 쉬운 지원금과 절약 정보를 매일 정리해 두는 경제 블로그예요.</span>
+      <span class="u">infotoday.kr<b>바로가기 ↗</b></span>
+    </span>
+  </a>
+
+  <a class="sb sb-blog naver" href="https://blog.naver.com/all-withyou" target="_blank" rel="noopener noreferrer">
+    <span class="in">
+      <span class="sb-head">
+        <span class="sb-mark naver" aria-hidden="true">N</span>
+        <span class="sb-kicker">네이버 블로그 · 경제</span>
+      </span>
+      <span class="t">러블리나 경제·지원금<br>블로그</span>
+      <span class="d">재테크는 기본, 기초부터 탄탄히.<br>지원금과 돈 관리 이야기를 이웃으로 만나요.</span>
+      <span class="u">blog.naver.com<b>바로가기 ↗</b></span>
+    </span>
+  </a>
+
+  <div class="sb sb-affil">
+    <span class="sb-head">
+      <span class="sb-mark shop" aria-hidden="true">₩</span>
+      <span class="sb-kicker">제휴 · 광고</span>
+    </span>
+    <span class="t">오늘의 핫딜 · 생활용품 특가</span>
+    <span class="d">매일 바뀌는 시니어 생활템 특가를 모아 둔 핫딜 사이트예요.<br>정수기 같은 생활가전도 쿠팡에서 바로 비교할 수 있죠.</span>
+    <a class="aff-main" href="https://hotdeal-today.github.io/hotdeal/" target="_blank" rel="noopener noreferrer">오늘의 핫딜 보기 <span aria-hidden="true">→</span></a>
+    <a class="aff-sub" href="https://link.coupang.com/a/je0xUlaovc" target="_blank" rel="sponsored noopener noreferrer" data-coupang="정수기">쿠팡 생활가전 보기 ↗</a>
+    <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  </div>
+
+  <p class="sb-note">위 배너에는 광고·제휴 링크가 포함되어 있으며, 이용 시 이 사이트가 일정액의 수수료를 받을 수 있습니다.</p>
+</aside>
+</div>
 
 <footer>
   <div class="wrap">
@@ -679,15 +952,17 @@ const ITEMS = [
     who: "건강보험 가입자·피부양자 모두 (나이 제한 없음)",
     benefit: "연 90만~843만원 초과분 환급",
     detail: [
-      "1년 동안 병·의원과 약국에 낸 건강보험 본인부담금이 내 소득분위 상한액을 넘으면, 넘은 금액을 공단이 돌려줘요.",
-      "2026년 상한액은 1분위 90만 원, 4~5분위 173만 원, 10분위 843만 원이에요. 요양병원에 120일 넘게 입원했다면 더 높은 금액이 적용됩니다.",
-      "비급여, 임플란트, 2~3인실 입원료, 추나요법은 합산에서 빠져요. 병원에서 ‘본인부담금 확인서’를 받아 두면 정확합니다."
+      "1년 동안 병·의원과 약국에 낸 본인부담금이 내 소득분위 상한액을 넘으면, 넘은 금액을 공단이 돌려줘요.",
+      "2026년 상한액은 1분위 90만 원, 4~5분위 173만 원, 10분위 843만 원이에요.",
+      "요양병원에 120일 넘게 입원했다면 더 높은 금액이 적용됩니다.",
+      "비급여, 임플란트, 2~3인실 입원료, 추나요법은 합산에서 빠져요.",
+      "병원에서 ‘본인부담금 확인서’를 받아 두면 계산이 정확합니다."
     ],
     links: [
       { label: "공단 초과금 조회·신청", url: "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do?articleNo=10945830&mode=view" },
       { label: "정부24 안내", url: "https://www.gov.kr/portal/service/serviceInfo/PTR000050350" }
     ],
-    note: "진료한 다음 해 8월경 안내문이 오고, 신청하면 본인 계좌로 들어와요. 3년이 지나면 받을 수 없어요."
+    note: "진료한 다음 해 8월경 안내문이 오고, 신청하면 본인 계좌로 들어와요.<br>3년이 지나면 받을 수 없으니 서두르세요."
   },
   {
     cat: "health",
@@ -697,15 +972,17 @@ const ITEMS = [
     who: "만 60세 이상, 아직 치매·경도인지장애 진단을 받지 않은 분",
     benefit: "선별검사 무료 · 검사비 최대 26만원",
     detail: [
-      "가까운 치매안심센터(보건소)에서 인지선별검사(CIST)를 무료로 받을 수 있어요. 60세 이상이면 누구나 대상입니다.",
-      "선별검사에서 인지저하가 나오면 협약병원에서 진단·감별검사를 받아요. 소득이 기준 중위 120% 이하면 진단검사 최대 15만 원, 감별검사 최대 11만 원을 지원해요.",
+      "가까운 치매안심센터(보건소)에서 인지선별검사(CIST)를 무료로 받을 수 있어요.",
+      "60세 이상이면 누구나 대상입니다.",
+      "선별검사에서 인지저하가 나오면 협약병원에서 진단·감별검사를 받아요.",
+      "소득이 기준 중위 120% 이하면 진단검사 최대 15만 원, 감별검사 최대 11만 원을 지원합니다.",
       "예약제로 운영하는 곳이 많으니 전화로 먼저 확인하고 신분증을 챙겨 가세요."
     ],
     links: [
       { label: "중앙치매센터", url: "https://www.nid.or.kr" },
       { label: "복지로", url: "https://www.bokjiro.go.kr" }
     ],
-    note: "지자체 예산에 따라 검사비 지원 기준이 조금 다를 수 있어요."
+    note: "지자체 예산에 따라 검사비 지원 기준이 조금씩 달라요."
   },
   {
     cat: "health",
@@ -715,9 +992,11 @@ const ITEMS = [
     who: "만 65세 이상 건강보험 가입자·피부양자",
     benefit: "2년마다 무료",
     detail: [
-      "만 65세 이상은 2년마다 국가건강검진을 무료로 받을 수 있어요. 혈압·혈당·콜레스테롤 같은 기본 검사를 포함합니다.",
-      "올해 내 차례인지, 어떤 검사가 포함되는지는 공단 앱이나 홈페이지에서 확인할 수 있어요.",
-      "검진기관을 미리 예약하고 신분증을 챙기세요. 위암·대장암 같은 암검진은 별도 주기로 함께 안내됩니다."
+      "만 65세 이상은 2년마다 국가건강검진을 무료로 받을 수 있어요.",
+      "혈압·혈당·콜레스테롤 같은 기본 검사가 포함돼 있죠.",
+      "올해 내 차례인지, 어떤 검사가 들어가는지는 공단 앱이나 홈페이지에서 확인할 수 있습니다.",
+      "검진기관을 미리 예약하고 신분증을 챙기세요.",
+      "위암·대장암 같은 암검진은 별도 주기로 함께 안내돼요."
     ],
     links: [
       { label: "국민건강보험공단", url: "https://www.nhis.or.kr" }
@@ -733,9 +1012,12 @@ const ITEMS = [
     who: "만 65세 이상 건강보험 가입자·피부양자",
     benefit: "본인부담 30% · 임플란트 평생 2개",
     detail: [
-      "임플란트는 1인당 평생 2개까지, 틀니는 같은 부위에 7년에 1회 건강보험이 적용돼요. 본인부담은 급여비용의 30%입니다.",
-      "치아가 하나도 없는 완전 무치악은 지금은 임플란트 대신 틀니가 적용돼요. 2027년 1월부터는 완전 무치악도 임플란트 2개(30%)가 적용될 예정입니다.",
-      "시술 전에 치과에서 공단에 대상자 등록을 해야 급여가 돼요. 등록 없이 하면 나중에 소급되지 않습니다.",
+      "임플란트는 1인당 평생 2개까지, 틀니는 같은 부위에 7년에 1회 건강보험이 적용돼요.",
+      "본인부담은 급여비용의 30%입니다.",
+      "치아가 하나도 없는 완전 무치악은 지금은 임플란트 대신 틀니가 적용돼요.",
+      "2027년 1월부터는 완전 무치악도 임플란트 2개(30%)가 적용될 예정이에요.",
+      "시술 전에 치과에서 공단에 대상자 등록을 해야 급여가 됩니다.",
+      "등록 없이 하면 나중에 소급되지 않으니 순서를 꼭 지키세요.",
       "기초·차상위·의료급여는 본인부담이 5~20%로 더 낮아요(임플란트 1종 10%·2종 20%, 틀니 1종 5%·2종 15%)."
     ],
     links: [
@@ -753,9 +1035,12 @@ const ITEMS = [
     who: "만 65세 이상, 지자체 조례에 따라 기초·차상위·기초연금 수급자 등",
     benefit: "보청기 최대 111만원 · 안경 10만원 안팎",
     detail: [
-      "보청기·안경은 국가 공통 지원이 아니라 사는 시·군·구 조례에 따라 달라요. 65세부터인 곳이 가장 많고, 70세·75세부터인 곳도 있습니다.",
-      "노인성 난청이면 보청기 구입비를 최대 111만~117만 9,000원 한도에서 지원하는 지자체가 많아요. 청각장애로 등록된 분은 건강보험 보청기 급여(기준액 131만 원)를 먼저 확인하세요.",
-      "안경·돋보기 구입비를 10만 원 안팎으로 지원하는 지자체도 있어요. 지원 결정을 먼저 받고 그 뒤에 사야 인정됩니다."
+      "보청기·안경은 국가 공통 지원이 아니라 사는 시·군·구 조례에 따라 달라요.",
+      "65세부터인 곳이 가장 많고, 70세·75세부터인 곳도 있습니다.",
+      "노인성 난청이면 보청기 구입비를 최대 111만~117만 9,000원 한도에서 지원하는 지자체가 많아요.",
+      "청각장애로 등록된 분은 건강보험 보청기 급여(기준액 131만 원)를 먼저 확인하세요.",
+      "안경·돋보기 구입비를 10만 원 안팎으로 지원하는 곳도 있어요.",
+      "지원 결정을 먼저 받고 그 뒤에 사야 인정됩니다."
     ],
     links: [
       { label: "복지로", url: "https://www.bokjiro.go.kr" },
@@ -772,9 +1057,11 @@ const ITEMS = [
     who: "만 65세 이상, 소득인정액이 선정기준액 이하인 어르신",
     benefit: { single: "월 최대 349,700원", couple: "부부 합쳐 월 최대 559,520원", low: "월 최대 349,700~559,520원" },
     detail: [
-      "2026년 선정기준액은 단독가구 월 247만 원, 부부가구 395만 2,000원이에요. 소득인정액이 이보다 낮아야 받을 수 있습니다.",
+      "2026년 선정기준액은 단독가구 월 247만 원, 부부가구 395만 2,000원이에요.",
+      "소득인정액이 이보다 낮아야 받을 수 있습니다.",
       "부부가 모두 받으면 각자 20%씩 줄어 두 분 합쳐 최대 559,520원이에요.",
-      "국민연금을 많이 받으면 일부 깎일 수 있어요. 정확한 예상 금액은 국민연금공단 모의계산으로 확인해 보세요."
+      "국민연금을 많이 받으면 일부 깎일 수 있어요.",
+      "정확한 예상 금액은 국민연금공단 모의계산으로 확인해 보세요."
     ],
     links: [
       { label: "정부24 기초연금", url: "https://www.gov.kr/portal/service/serviceInfo/SSE000000170" },
@@ -790,15 +1077,17 @@ const ITEMS = [
     who: "만 65세 이상 (일부 유형은 만 60세 이상), 기초연금 수급자 우대",
     benefit: "월 29만~76만원",
     detail: [
-      "공익활동(노노케어·학교급식 지원 등)은 월 30시간, 활동비 월 29만 원이에요. 기초연금 수급자가 주 대상입니다.",
-      "사회서비스형·역량활용형은 월 60시간, 급여가 월 76만 원 안팎이에요. 60세 이상도 참여할 수 있는 유형이 있습니다.",
+      "공익활동(노노케어·학교급식 지원 등)은 월 30시간, 활동비 월 29만 원이에요.",
+      "기초연금 수급자가 주 대상입니다.",
+      "사회서비스형·역량활용형은 월 60시간, 급여가 월 76만 원 안팎이에요.",
+      "60세 이상도 참여할 수 있는 유형이 있죠.",
       "생계급여 수급자, 건강보험 직장가입자, 장기요양 1~5등급은 참여할 수 없어요."
     ],
     links: [
       { label: "한국노인인력개발원", url: "https://www.kordi.or.kr" },
       { label: "복지로 안내", url: "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/SSE000000100" }
     ],
-    note: "보통 전년도 12월에 다음 해 참여자를 모집해요. 지금은 주민센터·시니어클럽에 대기 신청을 해두세요."
+    note: "보통 전년도 12월에 다음 해 참여자를 모집해요.<br>지금은 주민센터·시니어클럽에 대기 신청을 해두세요."
   },
   {
     cat: "living",
@@ -808,8 +1097,11 @@ const ITEMS = [
     who: "만 65세 이상",
     benefit: "지하철 무료 · KTX 평일 30% 할인",
     detail: [
-      "도시철도(지하철)는 만 65세 이상이면 무료예요. 서울은 무임 연령을 70세로 올리는 논의가 진행 중이지만 아직 확정되지 않아, 지금은 65세 기준 그대로입니다.",
-      "KTX·새마을호는 평일(토·일·공휴일 제외) 운임의 30%, 무궁화호 30%, 통근열차 50%가 할인돼요. 승차할 때 신분증을 꼭 챙기세요.",
+      "도시철도(지하철)는 만 65세 이상이면 무료예요.",
+      "서울은 무임 연령을 70세로 올리는 논의가 진행 중이지만 아직 확정되지 않았어요.",
+      "지금은 65세 기준 그대로입니다.",
+      "KTX·새마을호는 평일(토·일·공휴일 제외) 운임의 30%, 무궁화호 30%, 통근열차 50%가 할인돼요.",
+      "승차할 때 신분증을 꼭 챙기세요.",
       "고궁·능원·국립박물관·공원 같은 공공시설도 무료이거나 할인됩니다."
     ],
     links: [
@@ -826,9 +1118,11 @@ const ITEMS = [
     who: "생계·의료·주거·교육급여 수급 세대 중 노인(65세 이상)이 있는 가구",
     benefit: "연 295,200~701,300원",
     detail: [
-      "1인 세대 295,200원, 2인 407,500원, 3인 532,700원, 4인 이상 701,300원이에요. 여름·겨울 합쳐 이 금액 안에서 씁니다.",
+      "1인 세대 295,200원, 2인 407,500원, 3인 532,700원, 4인 이상 701,300원이에요.",
+      "여름·겨울 합쳐 이 금액 안에서 씁니다.",
       "전기·도시가스·지역난방은 요금에서 자동 차감되고, 등유·LPG·연탄은 국민행복카드로 살 수 있어요.",
-      "2026년 신청은 12월 31일까지예요. 작년에 받았어도 이사나 세대원 변동이 있으면 다시 신청해야 합니다."
+      "2026년 신청은 12월 31일까지예요.",
+      "작년에 받았어도 이사나 세대원 변동이 있으면 다시 신청해야 합니다."
     ],
     links: [
       { label: "에너지바우처", url: "https://www.energyv.or.kr" },
@@ -848,7 +1142,8 @@ const ITEMS = [
     detail: [
       "2026년 선정기준은 1인 가구 월 1,230,834원, 2인 가구 2,015,660원 이하예요.",
       "전세·월세에 살면 실제 임차료를 기준임대료 한도에서 매달 지원해요(1인 가구 최대 369,000원).",
-      "자기 집에 살면 도배·창호·난방 등 집수리를 지원해요. 만 65세 이상이면 안전손잡이·문턱 제거 같은 편의시설을 최대 50만 원 더 지원합니다."
+      "자기 집에 살면 도배·창호·난방 같은 집수리를 지원합니다.",
+      "만 65세 이상이면 안전손잡이·문턱 제거 같은 편의시설을 최대 50만 원 더 지원해요."
     ],
     links: [
       { label: "주거급여플러스", url: "https://www.jgplus.go.kr" },
@@ -864,14 +1159,15 @@ const ITEMS = [
     who: "부부 중 한 명이 만 55세 이상, 부부 합산 공시가격 12억 원 이하 주택 보유",
     benefit: "집값·나이 따라 매월 연금",
     detail: [
-      "집에 계속 살면서 매달 연금을 받는 제도예요. 2026년 3월부터 초기보증료가 1.0%로 낮아지고 월지급금이 올랐습니다.",
+      "집에 계속 살면서 매달 연금을 받는 제도예요.",
+      "2026년 3월부터 초기보증료가 1.0%로 낮아지고 월지급금이 올랐습니다.",
       "2026년 6월부터는 요양시설 입소, 자녀 봉양, 노인복지주택 이주 같은 사유가 있으면 실제로 살지 않아도 가입할 수 있어요.",
       "기초연금 수급자이면서 시세 2억 5,000만 원 미만 1주택이면 월지급금이 더 많은 우대형을 검토할 수 있습니다."
     ],
     links: [
       { label: "한국주택금융공사", url: "https://www.hf.go.kr" }
     ],
-    note: "가입 여부는 공시가격, 월지급금은 시세로 판단해요. 예상 금액은 공사 홈페이지에서 계산해 보세요."
+    note: "가입 여부는 공시가격, 월지급금은 시세로 판단해요.<br>예상 금액은 공사 홈페이지에서 계산해 보세요."
   },
   {
     cat: "housing",
@@ -882,16 +1178,68 @@ const ITEMS = [
     who: "만 65세 이상 무주택 세대구성원 (소득·자산 기준 충족)",
     benefit: "시세보다 낮은 공공임대",
     detail: [
-      "무장애 설계와 복지서비스가 함께 붙은 공공임대예요. LH청약플러스에서 단지별 모집공고를 확인합니다.",
+      "무장애 설계와 복지서비스가 함께 붙은 공공임대예요.",
+      "LH청약플러스에서 단지별 모집공고를 확인합니다.",
       "1순위는 생계·의료급여 수급자이고, 수급자가 아니어도 소득·자산 기준을 충족하면 3순위로 신청할 수 있어요.",
       "영구임대형은 총자산 2억 4,500만 원, 자동차 4,542만 원 이하 기준이 적용됩니다."
     ],
     links: [
       { label: "LH청약플러스", url: "https://apply.lh.or.kr" }
     ],
-    note: "단지마다 임대유형과 임대료가 달라요. 공고문의 유형을 꼭 확인하세요."
+    note: "단지마다 임대유형과 임대료가 달라요.<br>공고문의 유형을 꼭 확인하세요."
   }
 ];
+
+/* =========================== 사이드바 상단 광고 =========================== */
+const SB_ADS = {
+  all: {
+    theme: "housing",
+    tag: "시니어 맞춤 상담 · 광고",
+    title: "노후 준비,<br><em>상담 한 번</em>으로 정리",
+    lines: ["가전과 상조를 함께 상담", "시니어 가구에 맞춘 조건", "상담 신청은 비용 없이"],
+    cta: "무료 상담 신청하기",
+    href: "https://dbdbdeep.com/ma/link.php?lncd=S00282606BC06119165J",
+    rel: "sponsored noopener noreferrer"
+  },
+  health: {
+    theme: "health",
+    tag: "병원비·건강 · 광고",
+    title: "병원 가기 전에<br><em>무릎·관절</em>부터",
+    lines: ["계단·산책할 때 부담 덜기", "부모님이 자주 찾는 생활템", "쿠팡에서 가격 비교"],
+    cta: "무릎보호대 보기",
+    href: "https://link.coupang.com/a/je0xUigW1A",
+    rel: "sponsored noopener noreferrer"
+  },
+  dental: {
+    theme: "dental",
+    tag: "치과·보청기 · 공식 안내",
+    title: "임플란트·틀니,<br><em>본인부담</em> 먼저 확인",
+    lines: ["만 65세 임플란트 평생 2개", "틀니는 7년에 1회", "본인부담은 급여비용의 30%"],
+    cta: "급여 기준 확인하기",
+    href: "https://www.nhis.or.kr/nhis/policy/wbhada13600m01.do",
+    rel: "noopener noreferrer"
+  },
+  living: {
+    theme: "living",
+    tag: "생활비·여가 · 광고",
+    title: "은퇴 후 하루,<br><em>파크골프</em>로 시작",
+    lines: ["집 근처 파크골프장 안내", "장비·레슨 조건까지 함께", "5060에게 인기 있는 운동"],
+    cta: "이용 조건 확인하기",
+    href: "https://dbdbdeep.com/ma/link.php?lncd=S00282504RC06119176C",
+    rel: "sponsored noopener noreferrer"
+  },
+  housing: {
+    theme: "housing",
+    tag: "주거·가전 · 광고",
+    title: "이사·가전까지,<br><em>결합 상조</em>로 한 번에",
+    lines: ["가전 구매와 상조를 함께", "이사·정리 후 살림까지", "상담 신청은 비용 없이"],
+    cta: "무료 상담 신청하기",
+    href: "https://dbdbdeep.com/ma/link.php?lncd=S00282606BC06119165J",
+    rel: "sponsored noopener noreferrer"
+  }
+};
+
+const SB_PRIORITY = ["health", "dental", "living", "housing"];
 
 /* =========================== 상태 =========================== */
 const state = {
@@ -906,6 +1254,29 @@ const HH_LABEL = { single: "1인 단독", couple: "부부 가구", low: "기초�
 
 function track(name, params) {
   if (typeof gtag === "function") gtag("event", name, params || {});
+}
+
+/* 사이드바 상단 광고: 고른 관심 분야에 맞춰 교체 */
+function renderSideAd() {
+  const el = document.getElementById("sb-ad");
+  if (!el) return;
+
+  let key = "all";
+  if (state.cats.size > 0 && state.cats.size < SB_PRIORITY.length) {
+    key = SB_PRIORITY.filter(function (k) { return state.cats.has(k); })[0] || "all";
+  }
+
+  const ad = SB_ADS[key];
+  el.dataset.ad = ad.theme;
+  el.dataset.promo = "sidebar_" + key;
+  el.href = ad.href;
+  el.rel = ad.rel;
+  el.querySelector(".kicker").textContent = ad.tag;
+  el.querySelector(".title").innerHTML = ad.title;
+  el.querySelector(".list").innerHTML = ad.lines.map(function (l) {
+    return "<span>" + l + "</span>";
+  }).join("");
+  el.querySelector(".sb-cta").innerHTML = ad.cta + ' <b aria-hidden="true">→</b>';
 }
 
 /* 선택 버튼 */
@@ -923,6 +1294,7 @@ document.querySelectorAll(".opt").forEach(function (btn) {
       const on = state.cats.has(value);
       btn.setAttribute("aria-pressed", String(on));
       document.getElementById("warn").classList.toggle("on", state.cats.size === 0);
+      renderSideAd();
       return;
     }
 
@@ -973,7 +1345,7 @@ function render(opts) {
   if (picked.length === 0) {
     const d = document.createElement("div");
     d.className = "empty";
-    d.innerHTML = "<b>지금 조건에서는 바로 해당되는 항목이 없어요</b>관심 분야를 넓히거나 연령대를 다시 골라 보세요. 아래 ‘곧 받을 수 있는 항목’도 확인해 보세요.";
+    d.innerHTML = "<b>지금 조건에서는 바로 해당되는 항목이 없어요</b>관심 분야를 넓히거나 연령대를 다시 골라 보세요.<br>아래 ‘곧 받을 수 있는 항목’도 확인해 보세요.";
     cardsEl.appendChild(d);
   }
 
@@ -1007,7 +1379,7 @@ function render(opts) {
   if (upcoming.length) {
     const box = document.createElement("div");
     box.className = "upcoming";
-    box.innerHTML = "<h3>곧 받을 수 있는 항목</h3><p>지금 연령대에서는 아직 대상이 아니지만, 나이가 되면 확인해 볼 수 있어요.</p>";
+    box.innerHTML = "<h3>곧 받을 수 있는 항목</h3><p>지금 연령대에서는 아직 대상이 아니에요.<br>나이가 되면 다시 확인해 보세요.</p>";
     const ul = document.createElement("ul");
     upcoming.forEach(function (i) {
       const li = document.createElement("li");
@@ -1070,6 +1442,7 @@ document.addEventListener("click", function (e) {
   if (a.dataset.link) track("official_link_click", { item: a.dataset.link });
   if (a.dataset.cpa) track("cpa_click", { slot: a.dataset.cpa });
   if (a.dataset.coupang) track("coupang_click", { keyword: a.dataset.coupang });
+  if (a.dataset.promo) track("promo_click", { slot: a.dataset.promo });
 });
 
 document.getElementById("go").addEventListener("click", function () {
@@ -1086,6 +1459,7 @@ document.getElementById("again").addEventListener("click", function () {
 });
 
 renderCpa();
+renderSideAd();
 
 /* =========================================================
    URL 파라미터 딥링크
@@ -1104,6 +1478,7 @@ function syncOptions() {
     b.setAttribute("aria-pressed", String(on));
   });
   document.getElementById("warn").classList.toggle("on", state.cats.size === 0);
+  renderSideAd();
 }
 
 function applyQuery() {
@@ -1116,13 +1491,13 @@ function applyQuery() {
     valid = true;
   }
 
-  const hh = params.get("hh");
+  const hh = params.get("hh") || params.get("household");
   if (hh && VALID_HH.indexOf(hh) !== -1) {
     state.hh = hh;
     valid = true;
   }
 
-  const cats = params.getAll("cat")
+  const cats = params.getAll("cat").concat(params.getAll("topic"))
     .join(",")
     .split(",")
     .map(function (s) { return s.trim().toLowerCase(); })
