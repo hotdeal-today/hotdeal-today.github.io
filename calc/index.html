@@ -71,7 +71,7 @@ gtag('config', 'G-1MKV51FP6F');
           "name": "건강보험 본인부담상한제 환급금은 언제, 어떻게 받나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "진료한 다음 해 8월경 국민건강보험공단이 안내문을 보내고, 신청하면 본인 명의 계좌로 들어옵니다. 공단 홈페이지나 건강보험25시 앱에서 미지급 초과금을 조회할 수 있고, 신청하지 않고 3년이 지나면 받을 수 없습니다."
+            "text": "진료한 다음 해 8월경 국민건강보험공단이 안내문을 보내고, 신청하면 본인 명의 계좌로 들어옵니다. 공단 홈페이지나 The건강보험 앱에서 미지급 초과금을 조회할 수 있고, 신청하지 않고 3년이 지나면 받을 수 없습니다."
           }
         },
         {
@@ -471,7 +471,7 @@ gtag('config', 'G-1MKV51FP6F');
 <header class="hero">
   <div class="wrap">
     <p class="eyebrow">2026 시니어 생활비 사전</p>
-    <h1><span class="l1">부모님이 <em>몰라서 못 받는</em></span><span class="l2">지원금·환급금, <span class="keep">1분이면 확인</span></span></h1>
+    <h1><span class="l1">부모님이 <em>몰라서 못 받는</em></span> <span class="l2">지원금·환급금, <span class="keep">1분이면 확인</span></span></h1>
     <p class="lede">기초연금부터 건강보험 환급금, 임플란트·보청기까지. 나이와 가구 형태만 고르면 2026년 기준으로 내 조건에 맞는 항목만 골라 드려요. 자녀분이 부모님 대신 확인해도 됩니다.</p>
     <ul class="hero-meta">
       <li>만 60세 이상</li>
@@ -536,12 +536,14 @@ gtag('config', 'G-1MKV51FP6F');
     <div class="cards" id="cards"></div>
     <div id="upcoming"></div>
 
-    <div class="section-title">
-      <h2>함께 알아보면 좋은 것</h2>
-      <span class="tag">광고·제휴</span>
+    <div id="cpa-block">
+      <div class="section-title">
+        <h2>함께 알아보면 좋은 것</h2>
+        <span class="tag">광고·제휴</span>
+      </div>
+      <p class="section-sub">지원금을 확인했다면, 실제 생활비를 줄이는 데 도움이 되는 상담처예요.</p>
+      <div class="cpa-grid" id="cpa-grid"></div>
     </div>
-    <p class="section-sub">지원금을 확인했다면, 실제 생활비를 줄이는 데 도움이 되는 상담처예요.</p>
-    <div class="cpa-grid" id="cpa-grid"></div>
 
     <div class="coupang">
       <h3>이런 것도 함께 많이 찾아요</h3>
@@ -578,7 +580,7 @@ gtag('config', 'G-1MKV51FP6F');
     <details>
       <summary>건강보험 본인부담상한제 환급금은 언제, 어떻게 받나요?</summary>
       <div class="a">
-        <p>진료한 다음 해 8월경 국민건강보험공단이 안내문을 보내고, 본인 명의 계좌를 신청하면 들어와요. 공단 홈페이지나 ‘건강보험25시’ 앱에서 미지급 초과금을 조회할 수 있고, 전화(1577-1000)로도 확인됩니다.</p>
+        <p>진료한 다음 해 8월경 국민건강보험공단이 안내문을 보내고, 본인 명의 계좌를 신청하면 들어와요. 공단 홈페이지나 ‘The건강보험’ 앱에서 미지급 초과금을 조회할 수 있고, 전화(1577-1000)로도 확인됩니다.</p>
         <p>2026년 상한액은 1분위 90만 원부터 10분위 843만 원까지예요. 안내문을 받고도 신청하지 않으면 3년 뒤에는 소멸되니 미루지 마세요.</p>
         <p class="src">근거: 국민건강보험법 제44조, 2026년도 본인부담상한액 안내</p>
       </div>
@@ -939,7 +941,8 @@ function benefitText(item) {
   return item.benefit.single;
 }
 
-function render() {
+function render(opts) {
+  opts = opts || {};
   const age = AGES[state.age];
   const cardsEl = document.getElementById("cards");
   const upEl = document.getElementById("upcoming");
@@ -1016,10 +1019,13 @@ function render() {
     upEl.appendChild(box);
   }
 
-  document.getElementById("results").hidden = false;
-  document.getElementById("results").scrollIntoView({ behavior: "smooth", block: "start" });
-  document.getElementById("result-title").setAttribute("tabindex", "-1");
-  document.getElementById("result-title").focus({ preventScroll: true });
+  const resultsEl = document.getElementById("results");
+  resultsEl.hidden = false;
+  resultsEl.scrollIntoView({ behavior: opts.initial ? "auto" : "smooth", block: "start" });
+  if (!opts.initial) {
+    document.getElementById("result-title").setAttribute("tabindex", "-1");
+    document.getElementById("result-title").focus({ preventScroll: true });
+  }
 
   track("calc_result", {
     age_group: state.age,
@@ -1029,18 +1035,25 @@ function render() {
   });
 }
 
-/* CPA 카드 */
+/* CPA 카드: 링크가 채워진 슬롯만 노출하고, 모두 비어 있으면 섹션 전체를 숨김 */
 function renderCpa() {
   const grid = document.getElementById("cpa-grid");
+  const block = document.getElementById("cpa-block");
   grid.innerHTML = "";
-  CPA_ITEMS.forEach(function (c) {
+
+  const live = CPA_ITEMS.filter(function (c) {
+    return (CPA_LINKS[c.key] || "").trim().length > 0;
+  });
+
+  block.hidden = live.length === 0;
+  if (!live.length) return;
+
+  live.forEach(function (c) {
     const link = (CPA_LINKS[c.key] || "").trim();
     const el = document.createElement("div");
     el.className = "cpa";
 
-    const action = link
-      ? '<a class="btn" href="' + link + '" target="_blank" rel="sponsored noopener noreferrer" data-cpa="' + c.key + '">' + c.cta + "</a>"
-      : '<span class="btn" aria-disabled="true">상담 연결 준비 중</span><p class="ready">제휴처가 연결되면 이 버튼으로 바로 신청할 수 있어요.</p>';
+    const action = '<a class="btn" href="' + link + '" target="_blank" rel="sponsored noopener noreferrer" data-cpa="' + c.key + '">' + c.cta + "</a>";
 
     el.innerHTML =
       '<div class="mini">' + c.mini + "</div>" +
@@ -1073,6 +1086,61 @@ document.getElementById("again").addEventListener("click", function () {
 });
 
 renderCpa();
+
+/* =========================================================
+   URL 파라미터 딥링크
+   예) /calc/?age=65&hh=single&cat=dental&auto=1
+   파라미터가 없으면 기존과 동일하게 첫 화면만 보여 줍니다.
+   ========================================================= */
+const VALID_AGE = ["60", "65", "75"];
+const VALID_HH = ["single", "couple", "low"];
+const VALID_CAT = ["health", "dental", "living", "housing"];
+
+function syncOptions() {
+  document.querySelectorAll(".opt").forEach(function (b) {
+    const group = b.dataset.group;
+    const value = b.dataset.value;
+    const on = group === "cat" ? state.cats.has(value) : state[group] === value;
+    b.setAttribute("aria-pressed", String(on));
+  });
+  document.getElementById("warn").classList.toggle("on", state.cats.size === 0);
+}
+
+function applyQuery() {
+  const params = new URLSearchParams(window.location.search);
+  let valid = false;
+
+  const age = params.get("age");
+  if (age && VALID_AGE.indexOf(age) !== -1) {
+    state.age = age;
+    valid = true;
+  }
+
+  const hh = params.get("hh");
+  if (hh && VALID_HH.indexOf(hh) !== -1) {
+    state.hh = hh;
+    valid = true;
+  }
+
+  const cats = params.getAll("cat")
+    .join(",")
+    .split(",")
+    .map(function (s) { return s.trim().toLowerCase(); })
+    .filter(function (s) { return VALID_CAT.indexOf(s) !== -1; });
+
+  if (cats.length) {
+    state.cats = new Set(cats);
+    valid = true;
+  }
+
+  if (!valid && params.get("auto") !== "1") return;
+  if (state.cats.size === 0) return;
+
+  syncOptions();
+  render({ initial: true });
+}
+
+applyQuery();
 </script>
 </body>
 </html>
