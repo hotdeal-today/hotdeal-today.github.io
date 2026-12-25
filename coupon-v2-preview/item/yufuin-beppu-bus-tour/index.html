@@ -91,7 +91,7 @@ img{max-width:100%}
 .hub-banner .ov .k,.hub-banner h1,.hub-banner p{text-shadow:0 1px 3px rgba(2,6,23,.45)}
 .hub-banner .k{font-size:12px;font-weight:800;opacity:.92;letter-spacing:.02em}
 .hub-banner h1{margin:4px 0 4px;font-size:25px;font-weight:900;letter-spacing:-.03em;line-height:1.28}
-.hub-banner p{margin:0;font-size:13px;color:#e2e8f0;max-width:660px}
+.hub-banner p{margin:0;font-size:13px;line-height:1.62;color:#e2e8f0;max-width:660px}
 .hub-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
 .hub-chip{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line-strong);background:#fff;font-size:12.5px;font-weight:800;color:var(--sub)}
 .hub-chip:hover{border-color:#93c5fd;color:var(--brand);background:var(--brand-soft)}
@@ -145,33 +145,37 @@ img{max-width:100%}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .detail-kicker{display:inline-block;font-size:12px;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:999px;padding:3px 10px;margin-bottom:8px}
 .detail-title{margin:0 0 8px;font-size:22px;line-height:1.32;font-weight:800;letter-spacing:-.025em}
-.detail-lead{margin:0 0 14px;font-size:14.5px;color:var(--sub)}
+.lead-wrap{margin:0 0 14px}
+.detail-lead{margin:0 0 6px;font-size:14.5px;line-height:1.78;color:#334155;letter-spacing:-.005em}
+.detail-lead:last-child{margin-bottom:0}
 .hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:13px;display:block;margin-bottom:10px;background:#e2e8f0}
 .hero-cap{font-size:11.5px;color:var(--muted);margin:0 0 16px}
-.sec-h{margin:20px 0 8px;font-size:17px;font-weight:800;letter-spacing:-.015em}
+.sec-h{margin:24px 0 10px;font-size:17px;font-weight:800;letter-spacing:-.015em}
 .info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .info-cell{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:11px 12px}
 .info-cell .k{font-size:11.5px;font-weight:700;color:var(--muted)}
-.info-cell .v{font-size:13.5px;font-weight:700;margin-top:2px}
+.info-cell .v{font-size:13.5px;line-height:1.5;font-weight:700;margin-top:2px}
 .info-cell.wide{grid-column:1/-1}
 .tri-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .mini-box{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:12px;display:block}
 .mini-box .t{font-size:13.5px;font-weight:800;margin-bottom:3px}
-.mini-box p{margin:0;font-size:12.5px;color:var(--sub)}
+.mini-box p{margin:0;font-size:12.5px;line-height:1.58;color:var(--sub)}
 .hub-mini:hover{border-color:#93c5fd;background:#fff}
 .checks{list-style:none;margin:0;padding:0;display:grid;gap:7px}
 .checks li{background:var(--ok-bg);border:1px solid var(--ok-line);color:var(--ok);padding:9px 12px;border-radius:10px;font-size:13.5px;font-weight:600}
-.guide p{margin:0 0 10px;font-size:14px;color:#374151}
+.guide p{margin:0 0 5px;font-size:14.5px;line-height:1.78;color:#374151;letter-spacing:-.005em}
+.guide p:not(.gl){margin-top:16px}
+.guide p:first-child{margin-top:0}
 .rec-link{display:inline-block;margin-top:7px;font-size:12px;font-weight:800;color:var(--brand)}
 .compare-panel{background:var(--surface);border:2px solid #93c5fd;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .compare-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 .compare-top h2{margin:0 0 3px;font-size:18px;font-weight:800}
-.compare-top p{margin:0;font-size:13px;color:var(--muted)}
+.compare-top p{margin:0;font-size:13px;line-height:1.6;color:var(--muted)}
 .compare-tag{background:var(--best-bg);border:1px solid var(--best-line);color:var(--best);font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
 .pc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .pc{border-radius:12px;padding:12px 14px;border:1px solid var(--line);background:var(--soft)}
 .pc .pc-h{font-size:13px;font-weight:800;margin-bottom:6px}
-.pc ul{margin:0;padding-left:17px;display:grid;gap:5px;font-size:13px;color:#374151}
+.pc ul{margin:0;padding-left:17px;display:grid;gap:8px;font-size:13px;line-height:1.6;color:#374151}
 .pc.pros{background:var(--ok-bg);border-color:var(--ok-line)}
 .pc.pros .pc-h{color:var(--ok)}
 .pc.cons{background:#fff7f7;border-color:#fecaca}
@@ -195,7 +199,7 @@ img{max-width:100%}
 .ota-final .val{font-size:26px;font-weight:900;line-height:1.2;letter-spacing:-.02em;color:var(--ink);margin-top:1px}
 .ota-card.best .ota-final .val{color:var(--best)}
 .ota-final .val.na{color:var(--muted);font-size:18px;line-height:1.3}
-.ota-final .sub{font-size:11.5px;color:var(--sub);margin-top:3px}
+.ota-final .sub{font-size:11.5px;line-height:1.5;color:var(--sub);margin-top:3px}
 .ota-option{font-size:12px;color:var(--muted);font-weight:600;border-top:1px solid var(--line);padding-top:9px}
 .ota-rows{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;display:grid;gap:6px;font-size:12.5px}
 .ota-row{display:flex;justify-content:space-between;gap:8px}
@@ -205,25 +209,25 @@ img{max-width:100%}
 .ota-cancel{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--sub)}
 .ota-cancel > span:first-child{color:var(--muted);white-space:nowrap}
 .ota-cancel > span:last-child{font-weight:700;text-align:right;min-width:0;overflow-wrap:anywhere}
-.ota-note{margin:0;background:var(--soft);border-radius:8px;padding:8px 10px;font-size:12px;color:var(--sub);flex:1}
-.ota-meta{font-size:11px;color:var(--muted);margin:0}
+.ota-note{margin:0;background:var(--soft);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.6;color:var(--sub);flex:1}
+.ota-meta{font-size:11px;line-height:1.55;color:var(--muted);margin:0;overflow-wrap:anywhere}
 .ota-cta{width:100%;min-height:44px;border:0;border-radius:10px;color:#fff;font-size:13.5px;font-weight:800;font-family:inherit;display:flex;align-items:center;justify-content:center;margin-top:auto}
 .c-klook{background:#c2410c}.c-trip{background:#2563eb}.c-mrt{background:#0e7490}.c-agoda{background:#6d28d9}.c-yeogi{background:#be123c}
 .more-link{margin:12px 0 0;font-size:12.5px;color:var(--sub)}
 .more-link a{color:var(--brand);font-weight:800}
-.warn{margin-top:14px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:11px;padding:12px 14px;font-size:12.5px}
-.faq details{border:1px solid var(--line);border-radius:11px;padding:11px 13px;background:var(--soft);margin-bottom:8px}
-.faq summary{font-weight:700;font-size:13.5px;cursor:pointer}
-.faq p{margin:7px 0 0;font-size:13px;color:var(--sub)}
+.warn{margin-top:14px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:11px;padding:13px 15px;font-size:12.5px;line-height:1.75}
+.faq details{border:1px solid var(--line);border-radius:11px;padding:12px 14px;background:var(--soft);margin-bottom:9px}
+.faq summary{font-weight:700;font-size:14px;line-height:1.5;cursor:pointer}
+.faq p{margin:8px 0 0;font-size:13px;line-height:1.75;color:var(--sub)}
 .link-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .link-card{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:11px 12px;font-size:13px;font-weight:700}
 .link-card span{display:block;font-size:11.5px;color:var(--muted);font-weight:600;margin-top:2px}
 .pick-card{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
 .pick-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .pick-who{font-size:13.5px;font-weight:800;color:var(--brand-dark);letter-spacing:-.01em}
-.pick-card p{margin:0;font-size:12.5px;color:var(--sub);flex:1}
+.pick-card p{margin:0;font-size:12.5px;line-height:1.62;color:var(--sub);flex:1}
 .pick-cta{width:100%;min-height:40px;border:0;border-radius:10px;color:#fff;font-size:12.5px;font-weight:800;font-family:inherit;display:flex;align-items:center;justify-content:center;margin-top:2px;text-align:center}
-.tip-sub{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.tip-sub{margin:0 0 12px;font-size:13px;line-height:1.66;color:var(--muted)}
 .rel-grid{display:grid;gap:10px}
 .rel-grid.cols-1{grid-template-columns:minmax(0,540px)}
 .rel-grid.cols-2{grid-template-columns:repeat(2,1fr)}
@@ -293,8 +297,11 @@ img{max-width:100%}
   .ota-grid.cols-4 .ota-row span:last-child,.ota-grid.cols-4 .ota-cancel span:last-child{text-align:right}
   .home-hero{padding:24px 20px;border-radius:18px}
   .home-hero h1{font-size:23px}
-  .hub-banner img{height:190px}
-  .hub-banner .ov{padding:14px 16px 16px}
+  .hub-banner img{height:210px}
+  .hub-banner .ov{padding:14px 16px 18px}
+  .guide p{font-size:14px;line-height:1.8}
+  .detail-lead{font-size:14px;line-height:1.8}
+  .faq p{font-size:13px;line-height:1.78}
   .hub-banner h1{font-size:20px}
   .hub-banner p{font-size:12px}
 }
@@ -309,7 +316,7 @@ img{max-width:100%}
   .search-input{height:36px;font-size:13px;padding:0 12px}
   .home-hero h1{font-size:20px}
   .hero-lead{font-size:13.5px}
-  .hub-banner img{height:168px}
+  .hub-banner img{height:236px}
   .hub-banner h1{font-size:18px}
   /* v11: 390px 한 줄에서 상단 메뉴 5개가 모두 보이도록 폰트·패딩·간격 축소 */
   .nav-strip{gap:4px}
@@ -340,7 +347,7 @@ img{max-width:100%}
   <article class="panel">
     <span class="detail-kicker">후쿠오카 · 일일 투어 · 기준: 성인 1인</span>
     <h1 class="detail-title">후쿠오카 출발 히타·유후인·벳푸 1일 버스투어 (한국어 가이드) 최저가·할인 비교 · 여기어때 vs 클룩 vs 마이리얼트립 vs 트립닷컴</h1>
-    <p class="detail-lead">후쿠오카 출발 히타·유후인·벳푸 1일 버스투어는 하카타역 치쿠시구치의 오리엔탈호텔 로손 앞에서 07:30에 만나 07:50에 출발해 히타 마메다마치, 유후인, 유후다케(차창 관광), 벳푸 가마도지옥을 도는 라쿠투어 대표 코스입니다. 한국어 가이드가 동행하고 가마도지옥 입장권과 수건, 할인 쿠폰이 포함됩니다. 여기어때·클룩·마이리얼트립에서 같은 라쿠투어 상품을 판매하며, 트립닷컴에는 유사 코스가 올라와 있어 4곳을 비교해 볼 수 있습니다. 후쿠오카 유후인·벳푸 버스투어의 코스·집합장소·소요시간·가격·할인·취소 규정을 아래에서 정리했습니다.</p>
+    <div class="lead-wrap"><p class="detail-lead">후쿠오카 출발 히타·유후인·벳푸 1일 버스투어는</p><p class="detail-lead">하카타역 치쿠시구치의 오리엔탈호텔 로손 앞에서 07:30에 만나 07:50에 출발해 히타 마메다마치,</p><p class="detail-lead">유후인, 유후다케(차창 관광), 벳푸 가마도지옥을 도는 라쿠투어 대표 코스입니다.</p><p class="detail-lead">한국어 가이드가 동행하고 가마도지옥 입장권과 수건, 할인 쿠폰이 포함됩니다.</p><p class="detail-lead">여기어때·클룩·마이리얼트립에서 같은 라쿠투어 상품을 판매하며,</p><p class="detail-lead">트립닷컴에는 유사 코스가 올라와 있어 4곳을 비교해 볼 수 있습니다.</p><p class="detail-lead">후쿠오카 유후인·벳푸 버스투어의 코스·집합장소·소요시간·가격·할인·취소 규정을 아래에서 정리했습니다.</p></div>
     <img class="hero-img" src="/coupon-v2-preview/assets/yufuin.jpg" alt="유후인 마을과 유후다케" width="1200" height="750" />
     <p class="hero-cap">사진: 위키미디어 공용 (CC) · ★ 9.9 · 후기 22 (여기어때)</p>
   </article>
@@ -350,7 +357,7 @@ img{max-width:100%}
     <div class="info-grid"><div class="info-cell"><div class="k">출발 · 집결</div><div class="v">하카타역 치쿠시구치 출구 오리엔탈호텔 1층 로손 편의점 앞 07:30 미팅 / 07:50 출발</div></div><div class="info-cell"><div class="k">코스</div><div class="v">유후인(약 3시간 10분) → 유후다케(차창) → 벳푸 가마도지옥(약 40분) → 쿠스 휴게소 → 히타 마메다마치(약 1시간 10분) → 하카타역 18:00~18:30</div></div><div class="info-cell"><div class="k">소요 시간</div><div class="v">약 11시간</div></div><div class="info-cell"><div class="k">가이드</div><div class="v">한국어 가이드 동행 (라쿠투어)</div></div><div class="info-cell"><div class="k">포함 · 불포함</div><div class="v">버스·한국어 가이드·가마도지옥 입장권·수건·할인 쿠폰 포함 / 중식·개인 경비·여행자보험 불포함</div></div><div class="info-cell"><div class="k">취소 규정</div><div class="v">여기어때: 이용 29일 전 16:59까지 100% / 29일 전 17:00 이후 80% / 19일 전 70% / 6일 전 50% / 3일 전 17:00 이후 불가</div></div><div class="info-cell wide"><div class="k">이용 안내</div><div class="v">최소 모객 10명 · 선착순 자유석 · 24개월 이하 영아 탑승 불가</div></div></div>
 
     <h2 class="sec-h">✨ 특징</h2>
-    <div class="guide"><p>일정은 오전 7시 30분 하카타역 치쿠시구치 출구의 오리엔탈호텔 1층 로손 편의점 앞에서 만나 7시 50분에 출발합니다. 유후인(온천마을 산책·긴린코 호수·플로랄 빌리지, 약 3시간 10분, 자유 중식) → 유후다케 차창 관광 → 벳푸 가마도지옥(약 40분, 입장권 포함) → 쿠스 휴게소(10분) → 히타 마메다마치(약 1시간 10분) 순으로 돌고 18시~18시 30분경 하카타역으로 돌아옵니다.</p><p>라쿠투어는 후쿠오카 투어 중 가장 빠르게 출발해 유후인에 먼저 도착하는 일정을 내세웁니다. 현지 교통 규정 강화로 유후다케는 하차 관광 대신 차창 관광으로 운영하고, 그만큼 다른 관광지 체류 시간을 늘렸습니다. 최소 모객 인원은 10명이고 좌석은 선착순 자유석입니다. 24개월 이하 영아는 탑승할 수 없습니다.</p><p>후쿠오카 유후인·벳푸 버스투어 할인은 여기어때가 정가 57,000원에서 페이지 표시 8% 쿠폰을 적용한 52,440원으로 확인됐습니다. 클룩 라쿠투어 상품은 52,900원부터, 마이리얼트립 라쿠투어 상품은 39,900원부터입니다. 트립닷컴에는 히타 대신 다자이후를 넣은 다른 운영사 상품이 타임 특가 30% 적용 57,858원으로 확인됐습니다. 기본 요금은 날짜와 옵션에 따라 달라지므로 결제 화면 금액으로 비교하시길 권합니다.</p><p>유후인·벳푸 버스투어를 예약할 때는 집합 장소와 시간, 최소 모객 인원을 먼저 확인하시길 권합니다. 하카타역 치쿠시구치 출구의 오리엔탈호텔 1층 로손 편의점 앞에서 07:30에 만나 07:50에 출발하며, 최소 모객 인원은 10명이고 좌석은 선착순 자유석입니다. 24개월 이하 영아는 탑승할 수 없으니 함께 여행하는 가족이 있다면 예약 전에 확인하시길 권합니다.</p></div>
+    <div class="guide"><p>일정은 오전 7시 30분 하카타역 치쿠시구치 출구의 오리엔탈호텔 1층 로손 편의점 앞에서 만나 7시 50분에 출발합니다.</p><p class="gl">라쿠투어는 후쿠오카 투어 중 가장 빠르게 출발해 유후인에 먼저 도착하는 일정을 내세웁니다.</p><p>코스는 유후인(약 3시간 10분, 자유 중식) → 유후다케 차창 관광 → 벳푸 가마도지옥(약 40분) 순입니다.</p><p class="gl">이어서 쿠스 휴게소(10분)와 히타 마메다마치(약 1시간 10분)를 들러 하카타역으로 돌아옵니다.</p><p class="gl">유후인에서는 온천마을 산책과 긴린코 호수, 플로랄 빌리지를 둘러봅니다.</p><p>현지 교통 규정 강화로 유후다케는 하차 관광 대신 차창 관광으로 운영합니다.</p><p class="gl">그만큼 다른 관광지 체류 시간을 늘렸고, 일정은 18시~18시 30분경 하카타역으로 돌아옵니다.</p><p class="gl">전체 소요 시간은 약 11시간입니다.</p><p>벳푸 가마도지옥은 하얀 수증기가 피어오르는 지열 명소이고, 히타는 &#x27;작은 교토&#x27;로 불리는 역사 깊은 마을입니다.</p><p class="gl">버스와 한국어 가이드, 가마도지옥 입장권, 수건이 포함입니다.</p><p class="gl">중식과 개인 경비, 여행자보험은 불포함입니다.</p><p>최소 모객 인원은 10명이고 좌석은 선착순 자유석입니다.</p><p class="gl">24개월 이하 영아는 탑승할 수 없으니 함께 여행하는 가족이 있다면 예약 전에 확인하시길 권합니다.</p><p>여기어때 기준 이용 29일 전 16:59까지 전액 환불되고, 이후에는 기간에 따라 환불률이 단계적으로 낮아집니다.</p><p class="gl">이용 3일 전 17:00 이후에는 환불이 불가합니다.</p><p>유후인과 벳푸를 대중교통 환승 없이 하루에 돌고 싶을 때 잘 맞습니다.</p><p class="gl">긴린코 호수와 가마도지옥 입장권을 모두 챙기고 싶거나, 이동 중 한국어 설명을 듣고 싶다면 잘 맞습니다.</p><p class="gl">유후인·벳푸 버스투어는 후쿠오카 출발 1일 버스투어입니다.</p><p class="gl">집결지는 하카타역 치쿠시구치 출구 오리엔탈호텔 1층 로손 편의점 앞입니다.</p></div>
 
     <h2 class="sec-h">⚖️ 장단점</h2>
     <div class="pc-grid">
@@ -389,7 +396,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">52,440원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>이용 29일 전 16:59까지 100% / 29일 전 17:00 이후 80% / 19일 전 70% / 6일 전 50% / 3일 전 17:00 이후 불가</span></div>
-          <p class="ota-note">여기어때 experience 할인 적용가 · 라쿠투어 · 9.9 (22) · 가마도지옥 입장권·수건 포함</p>
+          <p class="ota-note">여기어때 experience 할인 적용가<br>라쿠투어<br>9.9 (22)<br>가마도지옥 입장권·수건 포함</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 여기어때 experience 상품 상세 페이지 p361</p>
           <a class="ota-cta c-yeogi" href="https://www.yeogi.com/experience/detail/%ED%88%AC%EC%96%B4-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EC%A0%84%EC%9D%BC%ED%88%AC%EC%96%B4-p361" target="_blank" rel="noopener sponsored">여기어때에서 가격 확인 →</a>
         </div>
@@ -410,7 +417,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">52,900원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>상품·날짜별 확인 (클룩 취소 규정)</span></div>
-          <p class="ota-note">라쿠투어 동일 상품 (클룩 후기 4.9·780건·10K+ 선택) · 목록 표시가 52,900원~</p>
+          <p class="ota-note">라쿠투어 동일 상품 (클룩 후기 4.9·780건·10K+ 선택)<br>목록 표시가 52,900원~</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 클룩 &#x27;유후인 여행 추천&#x27; 목록 표시가</p>
           <a class="ota-cta c-klook" href="https://affiliate.klook.com/redirect?aid=82631&amp;aff_adid=1618273&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F125183-new-fukuoka-kyushu-1-day-bus-tour%2F" target="_blank" rel="noopener sponsored">클룩에서 가격 확인 →</a>
         </div>
@@ -431,7 +438,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">39,900원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>상품·날짜별 확인 (마이리얼트립 취소 규정)</span></div>
-          <p class="ota-note">라쿠투어 동일 상품 (후기 4.9·977건) · 39,900원부터 · 최저가보장제</p>
+          <p class="ota-note">라쿠투어 동일 상품 (후기 4.9·977건)<br>39,900원부터<br>최저가보장제</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 마이리얼트립 상품 3153607 표시 가격</p>
           <a class="ota-cta c-mrt" href="https://experiences.myrealtrip.com/products/3153607" target="_blank" rel="noopener sponsored">마이리얼트립에서 가격 확인 →</a>
         </div>
@@ -452,13 +459,13 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">57,858원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>사용일 1일 전 10:00까지 무료 취소</span></div>
-          <p class="ota-note">트립닷컴에는 라쿠투어 히타 코스가 없어 유사 코스 기준 · 다자이후 포함 · 타임 특가 30% 적용가</p>
+          <p class="ota-note">트립닷컴에는 라쿠투어 히타 코스가 없어 유사 코스 기준<br>다자이후 포함<br>타임 특가 30% 적용가</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 트립닷컴 상품 94584046 표시 가격</p>
           <a class="ota-cta c-trip" href="https://kr.trip.com/things-to-do/detail/94584046/?Allianceid=11610089&amp;SID=337726131" target="_blank" rel="noopener sponsored">트립닷컴에서 가격 확인 →</a>
         </div></div>
 
     <div class="warn">
-      <strong>결제 전 확인</strong><br/>최소 모객 인원 10명으로 미달 시 취소될 수 있습니다. 유후다케는 차창 관광만 운영하고, 중식·여행자보험은 불포함입니다. 여기어때 취소 규정은 이용 29일 전 16:59까지 100% 환불, 29일 전 17:00 이후 80%, 19일 전 70%, 6일 전 50%, 3일 전 17:00 이후 불가입니다. 트립닷컴은 다자이후 코스·다른 운영사 상품입니다. 결제 화면에서 최종 금액을 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.
+      <strong>결제 전 확인</strong><br/>최소 모객 인원 10명으로 미달 시 취소될 수 있습니다.<br>유후다케는 차창 관광만 운영하고, 중식·여행자보험은 불포함입니다.<br>여기어때 취소 규정은 이용 29일 전 16:59까지 100% 환불, 29일 전 17:00 이후 80%,<br>19일 전 70%, 6일 전 50%, 3일 전 17:00 이후 불가입니다.<br>트립닷컴은 다자이후 코스·다른 운영사 상품입니다. 결제 화면에서 최종 금액을 확인하세요.<br>카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.
     </div>
   </section>
 
@@ -482,7 +489,7 @@ img{max-width:100%}
 
   <section class="panel faq" id="faq">
     <h2 class="sec-h" style="margin-top:0">자주 묻는 질문</h2>
-    <details open><summary>유후다케에서 내려서 구경할 수 있나요?</summary><p>현지 교통 규정 강화로 유후다케 등산로 입구 주변의 관광버스 정차가 제한되어 차창 관광으로만 운영합니다. 대신 다른 관광지 체류 시간이 늘어납니다.</p></details><details ><summary>가마도지옥 입장권과 점심이 포함되나요?</summary><p>가마도지옥 입장권과 수건, 할인 쿠폰은 포함입니다. 중식은 유후인 자유시간에 각자 해결하는 자유 중식이며 여행자보험은 불포함입니다.</p></details><details ><summary>최소 출발 인원이 있나요?</summary><p>네. 최소 모객 인원 10명으로, 미달 시 투어가 취소되거나 일정이 변경될 수 있습니다.</p></details><details ><summary>어느 플랫폼이 가장 저렴한가요?</summary><p>2026년 12월 24일 기준으로 마이리얼트립 라쿠투어 상품이 39,900원부터로 가장 낮고, 여기어때 52,440원(8% 쿠폰 적용), 클룩 52,900원 순입니다. 날짜와 옵션에 따라 달라질 수 있습니다.</p></details><details ><summary>유후인·벳푸 버스투어 집합 장소와 출발 시간은?</summary><p>하카타역 치쿠시구치 출구 오리엔탈호텔 1층 로손 편의점 앞에서 07:30에 만나 07:50에 출발해 18시~18시 30분경 하카타역으로 돌아옵니다.</p></details><details ><summary>유후인·벳푸 버스투어 할인은 어떻게 받나요?</summary><p>여기어때는 정가 57,000원에 페이지 표시 8% 쿠폰을 적용해 52,440원으로 확인됐습니다. 클룩 라쿠투어 상품은 52,900원부터, 마이리얼트립 라쿠투어 상품은 39,900원부터입니다.</p></details><details ><summary>유후인·벳푸 버스투어 취소 규정은 어떻게 되나요?</summary><p>여기어때 기준 이용 29일 전 16:59까지 100% 환불, 29일 전 17:00 이후 80%, 19일 전 70%, 6일 전 50%, 3일 전 17:00 이후 불가입니다. 플랫폼마다 취소 규정이 다르므로 예약 전에 확인하시길 권합니다.</p></details>
+    <details open><summary>유후다케에서 내려서 구경할 수 있나요?</summary><p>현지 교통 규정 강화로 유후다케 등산로 입구 주변의 관광버스 정차가 제한되어 차창 관광으로만 운영합니다.<br>대신 다른 관광지 체류 시간이 늘어납니다.</p></details><details ><summary>가마도지옥 입장권과 점심이 포함되나요?</summary><p>가마도지옥 입장권과 수건, 할인 쿠폰은 포함입니다.<br>중식은 유후인 자유시간에 각자 해결하는 자유 중식이며 여행자보험은 불포함입니다.</p></details><details ><summary>최소 출발 인원이 있나요?</summary><p>네. 최소 모객 인원 10명으로, 미달 시 투어가 취소되거나 일정이 변경될 수 있습니다.</p></details><details ><summary>어느 플랫폼이 가장 저렴한가요?</summary><p>2026년 12월 24일 기준으로 마이리얼트립 라쿠투어 상품이 39,900원부터로 가장 낮고,<br>여기어때 52,440원(8% 쿠폰 적용), 클룩 52,900원 순입니다.<br>날짜와 옵션에 따라 달라질 수 있습니다.</p></details><details ><summary>유후인·벳푸 버스투어 집합 장소와 출발 시간은?</summary><p>하카타역 치쿠시구치 출구 오리엔탈호텔 1층 로손 편의점 앞에서 07:30에 만나 07:50에 출발해<br>18시~18시 30분경 하카타역으로 돌아옵니다.</p></details><details ><summary>유후인·벳푸 버스투어 할인은 어떻게 받나요?</summary><p>여기어때는 정가 57,000원에 페이지 표시 8% 쿠폰을 적용해 52,440원으로 확인됐습니다.<br>클룩 라쿠투어 상품은 52,900원부터, 마이리얼트립 라쿠투어 상품은 39,900원부터입니다.</p></details><details ><summary>유후인·벳푸 버스투어 취소 규정은 어떻게 되나요?</summary><p>여기어때 기준 이용 29일 전 16:59까지 100% 환불, 29일 전 17:00 이후 80%,<br>19일 전 70%, 6일 전 50%, 3일 전 17:00 이후 불가입니다.<br>플랫폼마다 취소 규정이 다르므로 예약 전에 확인하시길 권합니다.</p></details>
   </section>
 
   <section class="panel" id="related">

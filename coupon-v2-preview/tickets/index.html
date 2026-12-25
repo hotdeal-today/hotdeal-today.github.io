@@ -88,7 +88,7 @@ img{max-width:100%}
 .hub-banner .ov .k,.hub-banner h1,.hub-banner p{text-shadow:0 1px 3px rgba(2,6,23,.45)}
 .hub-banner .k{font-size:12px;font-weight:800;opacity:.92;letter-spacing:.02em}
 .hub-banner h1{margin:4px 0 4px;font-size:25px;font-weight:900;letter-spacing:-.03em;line-height:1.28}
-.hub-banner p{margin:0;font-size:13px;color:#e2e8f0;max-width:660px}
+.hub-banner p{margin:0;font-size:13px;line-height:1.62;color:#e2e8f0;max-width:660px}
 .hub-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
 .hub-chip{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line-strong);background:#fff;font-size:12.5px;font-weight:800;color:var(--sub)}
 .hub-chip:hover{border-color:#93c5fd;color:var(--brand);background:var(--brand-soft)}
@@ -142,33 +142,37 @@ img{max-width:100%}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .detail-kicker{display:inline-block;font-size:12px;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:999px;padding:3px 10px;margin-bottom:8px}
 .detail-title{margin:0 0 8px;font-size:22px;line-height:1.32;font-weight:800;letter-spacing:-.025em}
-.detail-lead{margin:0 0 14px;font-size:14.5px;color:var(--sub)}
+.lead-wrap{margin:0 0 14px}
+.detail-lead{margin:0 0 6px;font-size:14.5px;line-height:1.78;color:#334155;letter-spacing:-.005em}
+.detail-lead:last-child{margin-bottom:0}
 .hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:13px;display:block;margin-bottom:10px;background:#e2e8f0}
 .hero-cap{font-size:11.5px;color:var(--muted);margin:0 0 16px}
-.sec-h{margin:20px 0 8px;font-size:17px;font-weight:800;letter-spacing:-.015em}
+.sec-h{margin:24px 0 10px;font-size:17px;font-weight:800;letter-spacing:-.015em}
 .info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .info-cell{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:11px 12px}
 .info-cell .k{font-size:11.5px;font-weight:700;color:var(--muted)}
-.info-cell .v{font-size:13.5px;font-weight:700;margin-top:2px}
+.info-cell .v{font-size:13.5px;line-height:1.5;font-weight:700;margin-top:2px}
 .info-cell.wide{grid-column:1/-1}
 .tri-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .mini-box{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:12px;display:block}
 .mini-box .t{font-size:13.5px;font-weight:800;margin-bottom:3px}
-.mini-box p{margin:0;font-size:12.5px;color:var(--sub)}
+.mini-box p{margin:0;font-size:12.5px;line-height:1.58;color:var(--sub)}
 .hub-mini:hover{border-color:#93c5fd;background:#fff}
 .checks{list-style:none;margin:0;padding:0;display:grid;gap:7px}
 .checks li{background:var(--ok-bg);border:1px solid var(--ok-line);color:var(--ok);padding:9px 12px;border-radius:10px;font-size:13.5px;font-weight:600}
-.guide p{margin:0 0 10px;font-size:14px;color:#374151}
+.guide p{margin:0 0 5px;font-size:14.5px;line-height:1.78;color:#374151;letter-spacing:-.005em}
+.guide p:not(.gl){margin-top:16px}
+.guide p:first-child{margin-top:0}
 .rec-link{display:inline-block;margin-top:7px;font-size:12px;font-weight:800;color:var(--brand)}
 .compare-panel{background:var(--surface);border:2px solid #93c5fd;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .compare-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 .compare-top h2{margin:0 0 3px;font-size:18px;font-weight:800}
-.compare-top p{margin:0;font-size:13px;color:var(--muted)}
+.compare-top p{margin:0;font-size:13px;line-height:1.6;color:var(--muted)}
 .compare-tag{background:var(--best-bg);border:1px solid var(--best-line);color:var(--best);font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
 .pc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .pc{border-radius:12px;padding:12px 14px;border:1px solid var(--line);background:var(--soft)}
 .pc .pc-h{font-size:13px;font-weight:800;margin-bottom:6px}
-.pc ul{margin:0;padding-left:17px;display:grid;gap:5px;font-size:13px;color:#374151}
+.pc ul{margin:0;padding-left:17px;display:grid;gap:8px;font-size:13px;line-height:1.6;color:#374151}
 .pc.pros{background:var(--ok-bg);border-color:var(--ok-line)}
 .pc.pros .pc-h{color:var(--ok)}
 .pc.cons{background:#fff7f7;border-color:#fecaca}
@@ -192,7 +196,7 @@ img{max-width:100%}
 .ota-final .val{font-size:26px;font-weight:900;line-height:1.2;letter-spacing:-.02em;color:var(--ink);margin-top:1px}
 .ota-card.best .ota-final .val{color:var(--best)}
 .ota-final .val.na{color:var(--muted);font-size:18px;line-height:1.3}
-.ota-final .sub{font-size:11.5px;color:var(--sub);margin-top:3px}
+.ota-final .sub{font-size:11.5px;line-height:1.5;color:var(--sub);margin-top:3px}
 .ota-option{font-size:12px;color:var(--muted);font-weight:600;border-top:1px solid var(--line);padding-top:9px}
 .ota-rows{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;display:grid;gap:6px;font-size:12.5px}
 .ota-row{display:flex;justify-content:space-between;gap:8px}
@@ -202,25 +206,25 @@ img{max-width:100%}
 .ota-cancel{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--sub)}
 .ota-cancel > span:first-child{color:var(--muted);white-space:nowrap}
 .ota-cancel > span:last-child{font-weight:700;text-align:right;min-width:0;overflow-wrap:anywhere}
-.ota-note{margin:0;background:var(--soft);border-radius:8px;padding:8px 10px;font-size:12px;color:var(--sub);flex:1}
-.ota-meta{font-size:11px;color:var(--muted);margin:0}
+.ota-note{margin:0;background:var(--soft);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.6;color:var(--sub);flex:1}
+.ota-meta{font-size:11px;line-height:1.55;color:var(--muted);margin:0;overflow-wrap:anywhere}
 .ota-cta{width:100%;min-height:44px;border:0;border-radius:10px;color:#fff;font-size:13.5px;font-weight:800;font-family:inherit;display:flex;align-items:center;justify-content:center;margin-top:auto}
 .c-klook{background:#c2410c}.c-trip{background:#2563eb}.c-mrt{background:#0e7490}.c-agoda{background:#6d28d9}.c-yeogi{background:#be123c}
 .more-link{margin:12px 0 0;font-size:12.5px;color:var(--sub)}
 .more-link a{color:var(--brand);font-weight:800}
-.warn{margin-top:14px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:11px;padding:12px 14px;font-size:12.5px}
-.faq details{border:1px solid var(--line);border-radius:11px;padding:11px 13px;background:var(--soft);margin-bottom:8px}
-.faq summary{font-weight:700;font-size:13.5px;cursor:pointer}
-.faq p{margin:7px 0 0;font-size:13px;color:var(--sub)}
+.warn{margin-top:14px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:11px;padding:13px 15px;font-size:12.5px;line-height:1.75}
+.faq details{border:1px solid var(--line);border-radius:11px;padding:12px 14px;background:var(--soft);margin-bottom:9px}
+.faq summary{font-weight:700;font-size:14px;line-height:1.5;cursor:pointer}
+.faq p{margin:8px 0 0;font-size:13px;line-height:1.75;color:var(--sub)}
 .link-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .link-card{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:11px 12px;font-size:13px;font-weight:700}
 .link-card span{display:block;font-size:11.5px;color:var(--muted);font-weight:600;margin-top:2px}
 .pick-card{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
 .pick-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .pick-who{font-size:13.5px;font-weight:800;color:var(--brand-dark);letter-spacing:-.01em}
-.pick-card p{margin:0;font-size:12.5px;color:var(--sub);flex:1}
+.pick-card p{margin:0;font-size:12.5px;line-height:1.62;color:var(--sub);flex:1}
 .pick-cta{width:100%;min-height:40px;border:0;border-radius:10px;color:#fff;font-size:12.5px;font-weight:800;font-family:inherit;display:flex;align-items:center;justify-content:center;margin-top:2px;text-align:center}
-.tip-sub{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.tip-sub{margin:0 0 12px;font-size:13px;line-height:1.66;color:var(--muted)}
 .rel-grid{display:grid;gap:10px}
 .rel-grid.cols-1{grid-template-columns:minmax(0,540px)}
 .rel-grid.cols-2{grid-template-columns:repeat(2,1fr)}
@@ -290,8 +294,11 @@ img{max-width:100%}
   .ota-grid.cols-4 .ota-row span:last-child,.ota-grid.cols-4 .ota-cancel span:last-child{text-align:right}
   .home-hero{padding:24px 20px;border-radius:18px}
   .home-hero h1{font-size:23px}
-  .hub-banner img{height:190px}
-  .hub-banner .ov{padding:14px 16px 16px}
+  .hub-banner img{height:210px}
+  .hub-banner .ov{padding:14px 16px 18px}
+  .guide p{font-size:14px;line-height:1.8}
+  .detail-lead{font-size:14px;line-height:1.8}
+  .faq p{font-size:13px;line-height:1.78}
   .hub-banner h1{font-size:20px}
   .hub-banner p{font-size:12px}
 }
@@ -306,7 +313,7 @@ img{max-width:100%}
   .search-input{height:36px;font-size:13px;padding:0 12px}
   .home-hero h1{font-size:20px}
   .hero-lead{font-size:13.5px}
-  .hub-banner img{height:168px}
+  .hub-banner img{height:236px}
   .hub-banner h1{font-size:18px}
   /* v11: 390px 한 줄에서 상단 메뉴 5개가 모두 보이도록 폰트·패딩·간격 축소 */
   .nav-strip{gap:4px}
@@ -338,7 +345,7 @@ img{max-width:100%}
     <div class="ov">
       <span class="k">카테고리 · 티켓·패스</span>
       <h1>일본 티켓·패스 최저가 비교 (8개)</h1>
-      <p>일본 인기 티켓·패스 8개를 클룩·트립닷컴·마이리얼트립의 원가와 공식 쿠폰 적용가로 성인 1인 기준 비교합니다. 가격은 2026-12-24 확인 기준이며, 실제 결제가와 쿠폰 적용 조건은 결제 화면에서 최종 확인하세요.</p>
+      <p>일본 인기 티켓·패스 8개를 클룩·트립닷컴·마이리얼트립의 원가와 공식 쿠폰 적용가로 성인 1인 기준 비교합니다.<br>가격은 2026-12-24 확인 기준이며, 실제 결제가와 쿠폰 적용 조건은 결제 화면에서 최종 확인하세요.</p>
     </div>
   </section>
   
@@ -485,11 +492,11 @@ img{max-width:100%}
   
   <section class="panel" id="hubGuide">
     <h2 class="sec-h" style="margin-top:0">티켓·패스 고르는 법 · 날짜·시간 지정제 확인</h2>
-    <div class="guide"><p>일본 티켓·패스는 날짜 지정제와 시간 지정제, 자유 이용으로 나뉩니다. 도쿄디즈니리조트 1데이 패스포트는 랜드와 씨 중 하루를 고르는 날짜 지정제이고, 워너브러더스 스튜디오 투어 도쿄와 teamLab Planets TOKYO는 지정일·지정 시간제입니다. USJ 1일 입장권도 방문일 시즌 등급에 따라 가격이 달라집니다.</p><p>시부야 스카이는 14:59 이전과 15시 이후 요금이 달라 입장 시간을 정할 때 요금 차이를 함께 봐야 하고, 오사카 주유패스는 지하철·시내버스 1일 무제한 승차와 시설 입장 혜택이 포함된 1일권입니다. 간사이공항 교통은 간사이공항→오사카·교토·덴노지 직행 JR 하루카와 간사이공항↔난바 약 40분의 전 좌석 지정석 라피트를 용도에 따라 고르시면 됩니다.</p><p>티켓 카드에 표시된 금액은 기본 요금(~부터)인 경우가 많아 실제 방문일·시간대 금액과 다릅니다. 결제 화면에서 성인 1인 최종 금액을 확인하시고, 취소·환불 규정은 상품마다 다르므로 예약 전에 확인하시길 권합니다. 가격 확인일은 2026-12-24입니다.</p></div>
+    <div class="guide"><p>일본 티켓·패스는 날짜 지정제와 시간 지정제, 자유 이용으로 나뉩니다.</p><p class="gl">도쿄디즈니리조트 1데이 패스포트는 랜드와 씨 중 하루를 고르는 날짜 지정제이고,</p><p class="gl">워너브러더스 스튜디오 투어 도쿄와 teamLab Planets TOKYO는 지정일·지정 시간제입니다.</p><p class="gl">USJ 1일 입장권도 방문일 시즌 등급에 따라 가격이 달라집니다.</p><p>시부야 스카이는 14:59 이전과 15시 이후 요금이 달라 입장 시간을 정할 때 요금 차이를 함께 봐야 하고,</p><p class="gl">오사카 주유패스는 지하철·시내버스 1일 무제한 승차와 시설 입장 혜택이 포함된 1일권입니다.</p><p class="gl">간사이공항 교통은 간사이공항→오사카·교토·덴노지 직행 JR 하루카와 간사이공항↔난바 약 40분의 전 좌석 지정석 라피트를 용도에 따라 고르시면 됩니다.</p><p>티켓 카드에 표시된 금액은 기본 요금(~부터)인 경우가 많아 실제 방문일·시간대 금액과 다릅니다.</p><p class="gl">결제 화면에서 성인 1인 최종 금액을 확인하시고,</p><p class="gl">취소·환불 규정은 상품마다 다르므로 예약 전에 확인하시길 권합니다. 가격 확인일은 2026-12-24입니다.</p></div>
   </section>
   <section class="panel faq" id="hubFaq">
     <h2 class="sec-h" style="margin-top:0">자주 묻는 질문</h2>
-    <details open><summary>도쿄 티켓은 날짜를 미리 정해야 하나요?</summary><p>도쿄디즈니리조트 1데이 패스포트는 날짜 지정제, 워너브러더스 스튜디오 투어 도쿄와 teamLab Planets TOKYO는 지정일·지정 시간제입니다. 원하는 날짜와 시간대가 매진될 수 있으므로 미리 예약하시길 권합니다.</p></details><details ><summary>시부야 스카이 입장권 요금은 시간대마다 다른가요?</summary><p>네. 14:59 이전과 15시 이후 요금이 달라 입장 시간을 정할 때 요금 차이를 함께 확인하셔야 합니다.</p></details><details ><summary>기본 요금(~부터)과 실제 결제가는 언제 다른가요?</summary><p>기본 요금은 가장 저렴한 날짜·옵션 기준이라 방문일과 시간대에 따라 금액이 올라갑니다. 결제 화면에서 성인 1인 최종 금액을 확인하세요.</p></details>
+    <details open><summary>도쿄 티켓은 날짜를 미리 정해야 하나요?</summary><p>도쿄디즈니리조트 1데이 패스포트는 날짜 지정제,<br>워너브러더스 스튜디오 투어 도쿄와 teamLab Planets TOKYO는 지정일·지정 시간제입니다.<br>원하는 날짜와 시간대가 매진될 수 있으므로 미리 예약하시길 권합니다.</p></details><details ><summary>시부야 스카이 입장권 요금은 시간대마다 다른가요?</summary><p>네. 14:59 이전과 15시 이후 요금이 달라 입장 시간을 정할 때 요금 차이를 함께 확인하셔야 합니다.</p></details><details ><summary>기본 요금(~부터)과 실제 결제가는 언제 다른가요?</summary><p>기본 요금은 가장 저렴한 날짜·옵션 기준이라 방문일과 시간대에 따라 금액이 올라갑니다.<br>결제 화면에서 성인 1인 최종 금액을 확인하세요.</p></details>
   </section>
   <p class="notice">가격 확인 기준일 2026-12-24 · 모든 가격 1인 기준 · 카드사 추가 할인 제외</p>
 

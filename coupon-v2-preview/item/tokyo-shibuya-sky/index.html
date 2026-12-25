@@ -91,7 +91,7 @@ img{max-width:100%}
 .hub-banner .ov .k,.hub-banner h1,.hub-banner p{text-shadow:0 1px 3px rgba(2,6,23,.45)}
 .hub-banner .k{font-size:12px;font-weight:800;opacity:.92;letter-spacing:.02em}
 .hub-banner h1{margin:4px 0 4px;font-size:25px;font-weight:900;letter-spacing:-.03em;line-height:1.28}
-.hub-banner p{margin:0;font-size:13px;color:#e2e8f0;max-width:660px}
+.hub-banner p{margin:0;font-size:13px;line-height:1.62;color:#e2e8f0;max-width:660px}
 .hub-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
 .hub-chip{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line-strong);background:#fff;font-size:12.5px;font-weight:800;color:var(--sub)}
 .hub-chip:hover{border-color:#93c5fd;color:var(--brand);background:var(--brand-soft)}
@@ -145,33 +145,37 @@ img{max-width:100%}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .detail-kicker{display:inline-block;font-size:12px;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:999px;padding:3px 10px;margin-bottom:8px}
 .detail-title{margin:0 0 8px;font-size:22px;line-height:1.32;font-weight:800;letter-spacing:-.025em}
-.detail-lead{margin:0 0 14px;font-size:14.5px;color:var(--sub)}
+.lead-wrap{margin:0 0 14px}
+.detail-lead{margin:0 0 6px;font-size:14.5px;line-height:1.78;color:#334155;letter-spacing:-.005em}
+.detail-lead:last-child{margin-bottom:0}
 .hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:13px;display:block;margin-bottom:10px;background:#e2e8f0}
 .hero-cap{font-size:11.5px;color:var(--muted);margin:0 0 16px}
-.sec-h{margin:20px 0 8px;font-size:17px;font-weight:800;letter-spacing:-.015em}
+.sec-h{margin:24px 0 10px;font-size:17px;font-weight:800;letter-spacing:-.015em}
 .info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .info-cell{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:11px 12px}
 .info-cell .k{font-size:11.5px;font-weight:700;color:var(--muted)}
-.info-cell .v{font-size:13.5px;font-weight:700;margin-top:2px}
+.info-cell .v{font-size:13.5px;line-height:1.5;font-weight:700;margin-top:2px}
 .info-cell.wide{grid-column:1/-1}
 .tri-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .mini-box{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:12px;display:block}
 .mini-box .t{font-size:13.5px;font-weight:800;margin-bottom:3px}
-.mini-box p{margin:0;font-size:12.5px;color:var(--sub)}
+.mini-box p{margin:0;font-size:12.5px;line-height:1.58;color:var(--sub)}
 .hub-mini:hover{border-color:#93c5fd;background:#fff}
 .checks{list-style:none;margin:0;padding:0;display:grid;gap:7px}
 .checks li{background:var(--ok-bg);border:1px solid var(--ok-line);color:var(--ok);padding:9px 12px;border-radius:10px;font-size:13.5px;font-weight:600}
-.guide p{margin:0 0 10px;font-size:14px;color:#374151}
+.guide p{margin:0 0 5px;font-size:14.5px;line-height:1.78;color:#374151;letter-spacing:-.005em}
+.guide p:not(.gl){margin-top:16px}
+.guide p:first-child{margin-top:0}
 .rec-link{display:inline-block;margin-top:7px;font-size:12px;font-weight:800;color:var(--brand)}
 .compare-panel{background:var(--surface);border:2px solid #93c5fd;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .compare-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 .compare-top h2{margin:0 0 3px;font-size:18px;font-weight:800}
-.compare-top p{margin:0;font-size:13px;color:var(--muted)}
+.compare-top p{margin:0;font-size:13px;line-height:1.6;color:var(--muted)}
 .compare-tag{background:var(--best-bg);border:1px solid var(--best-line);color:var(--best);font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
 .pc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .pc{border-radius:12px;padding:12px 14px;border:1px solid var(--line);background:var(--soft)}
 .pc .pc-h{font-size:13px;font-weight:800;margin-bottom:6px}
-.pc ul{margin:0;padding-left:17px;display:grid;gap:5px;font-size:13px;color:#374151}
+.pc ul{margin:0;padding-left:17px;display:grid;gap:8px;font-size:13px;line-height:1.6;color:#374151}
 .pc.pros{background:var(--ok-bg);border-color:var(--ok-line)}
 .pc.pros .pc-h{color:var(--ok)}
 .pc.cons{background:#fff7f7;border-color:#fecaca}
@@ -195,7 +199,7 @@ img{max-width:100%}
 .ota-final .val{font-size:26px;font-weight:900;line-height:1.2;letter-spacing:-.02em;color:var(--ink);margin-top:1px}
 .ota-card.best .ota-final .val{color:var(--best)}
 .ota-final .val.na{color:var(--muted);font-size:18px;line-height:1.3}
-.ota-final .sub{font-size:11.5px;color:var(--sub);margin-top:3px}
+.ota-final .sub{font-size:11.5px;line-height:1.5;color:var(--sub);margin-top:3px}
 .ota-option{font-size:12px;color:var(--muted);font-weight:600;border-top:1px solid var(--line);padding-top:9px}
 .ota-rows{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;display:grid;gap:6px;font-size:12.5px}
 .ota-row{display:flex;justify-content:space-between;gap:8px}
@@ -205,25 +209,25 @@ img{max-width:100%}
 .ota-cancel{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--sub)}
 .ota-cancel > span:first-child{color:var(--muted);white-space:nowrap}
 .ota-cancel > span:last-child{font-weight:700;text-align:right;min-width:0;overflow-wrap:anywhere}
-.ota-note{margin:0;background:var(--soft);border-radius:8px;padding:8px 10px;font-size:12px;color:var(--sub);flex:1}
-.ota-meta{font-size:11px;color:var(--muted);margin:0}
+.ota-note{margin:0;background:var(--soft);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.6;color:var(--sub);flex:1}
+.ota-meta{font-size:11px;line-height:1.55;color:var(--muted);margin:0;overflow-wrap:anywhere}
 .ota-cta{width:100%;min-height:44px;border:0;border-radius:10px;color:#fff;font-size:13.5px;font-weight:800;font-family:inherit;display:flex;align-items:center;justify-content:center;margin-top:auto}
 .c-klook{background:#c2410c}.c-trip{background:#2563eb}.c-mrt{background:#0e7490}.c-agoda{background:#6d28d9}.c-yeogi{background:#be123c}
 .more-link{margin:12px 0 0;font-size:12.5px;color:var(--sub)}
 .more-link a{color:var(--brand);font-weight:800}
-.warn{margin-top:14px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:11px;padding:12px 14px;font-size:12.5px}
-.faq details{border:1px solid var(--line);border-radius:11px;padding:11px 13px;background:var(--soft);margin-bottom:8px}
-.faq summary{font-weight:700;font-size:13.5px;cursor:pointer}
-.faq p{margin:7px 0 0;font-size:13px;color:var(--sub)}
+.warn{margin-top:14px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:11px;padding:13px 15px;font-size:12.5px;line-height:1.75}
+.faq details{border:1px solid var(--line);border-radius:11px;padding:12px 14px;background:var(--soft);margin-bottom:9px}
+.faq summary{font-weight:700;font-size:14px;line-height:1.5;cursor:pointer}
+.faq p{margin:8px 0 0;font-size:13px;line-height:1.75;color:var(--sub)}
 .link-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .link-card{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:11px 12px;font-size:13px;font-weight:700}
 .link-card span{display:block;font-size:11.5px;color:var(--muted);font-weight:600;margin-top:2px}
 .pick-card{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
 .pick-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .pick-who{font-size:13.5px;font-weight:800;color:var(--brand-dark);letter-spacing:-.01em}
-.pick-card p{margin:0;font-size:12.5px;color:var(--sub);flex:1}
+.pick-card p{margin:0;font-size:12.5px;line-height:1.62;color:var(--sub);flex:1}
 .pick-cta{width:100%;min-height:40px;border:0;border-radius:10px;color:#fff;font-size:12.5px;font-weight:800;font-family:inherit;display:flex;align-items:center;justify-content:center;margin-top:2px;text-align:center}
-.tip-sub{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.tip-sub{margin:0 0 12px;font-size:13px;line-height:1.66;color:var(--muted)}
 .rel-grid{display:grid;gap:10px}
 .rel-grid.cols-1{grid-template-columns:minmax(0,540px)}
 .rel-grid.cols-2{grid-template-columns:repeat(2,1fr)}
@@ -293,8 +297,11 @@ img{max-width:100%}
   .ota-grid.cols-4 .ota-row span:last-child,.ota-grid.cols-4 .ota-cancel span:last-child{text-align:right}
   .home-hero{padding:24px 20px;border-radius:18px}
   .home-hero h1{font-size:23px}
-  .hub-banner img{height:190px}
-  .hub-banner .ov{padding:14px 16px 16px}
+  .hub-banner img{height:210px}
+  .hub-banner .ov{padding:14px 16px 18px}
+  .guide p{font-size:14px;line-height:1.8}
+  .detail-lead{font-size:14px;line-height:1.8}
+  .faq p{font-size:13px;line-height:1.78}
   .hub-banner h1{font-size:20px}
   .hub-banner p{font-size:12px}
 }
@@ -309,7 +316,7 @@ img{max-width:100%}
   .search-input{height:36px;font-size:13px;padding:0 12px}
   .home-hero h1{font-size:20px}
   .hero-lead{font-size:13.5px}
-  .hub-banner img{height:168px}
+  .hub-banner img{height:236px}
   .hub-banner h1{font-size:18px}
   /* v11: 390px 한 줄에서 상단 메뉴 5개가 모두 보이도록 폰트·패딩·간격 축소 */
   .nav-strip{gap:4px}
@@ -340,7 +347,7 @@ img{max-width:100%}
   <article class="panel">
     <span class="detail-kicker">도쿄 · 티켓·패스 · 기준: 성인 1인</span>
     <h1 class="detail-title">도쿄 시부야 스카이 전망대 입장권 최저가·할인 비교 · 클룩 vs 트립닷컴 vs 마이리얼트립</h1>
-    <p class="detail-lead">도쿄 시부야 스카이(SHIBUYA SKY) 입장권은 시부야 스크램블 스퀘어 최상층 지상 229m의 야외 전망대에 오르는 시간 지정 티켓입니다. 스카이 갤러리·스카이 스테이지·스카이 게이트 세 구역에서 도쿄 타워, 도쿄 스카이트리, 요요기 공원과 맑은 날 후지산까지 360도 파노라마를 볼 수 있습니다. 공식 웹 요금은 성인 2,700엔(14:59 이전 입장)과 3,400엔(15:00 이후 입장)으로 나뉘고, 입장일 2주 전 0시(일본 시간)에 티켓이 열립니다. 시부야 스카이 입장권 가격·할인·예약 방법과 시간대별 요금을 아래에서 비교해 보세요.</p>
+    <div class="lead-wrap"><p class="detail-lead">도쿄 시부야 스카이(SHIBUYA SKY) 입장권은</p><p class="detail-lead">시부야 스크램블 스퀘어 최상층 지상 229m의 야외 전망대에 오르는 시간 지정 티켓입니다.</p><p class="detail-lead">스카이 갤러리·스카이 스테이지·스카이 게이트 세 구역에서 도쿄 타워, 도쿄 스카이트리,</p><p class="detail-lead">요요기 공원과 맑은 날 후지산까지 360도 파노라마를 볼 수 있습니다.</p><p class="detail-lead">공식 웹 요금은 성인 2,700엔(14:59 이전 입장)과 3,400엔(15:00 이후 입장)으로 나뉘고,</p><p class="detail-lead">입장일 2주 전 0시(일본 시간)에 티켓이 열립니다.</p><p class="detail-lead">시부야 스카이 입장권 가격·할인·예약 방법과 시간대별 요금을 아래에서 비교해 보세요.</p></div>
     <img class="hero-img" src="/coupon-v2-preview/assets/shibuyasky.jpg" alt="시부야 스크램블 스퀘어 (SHIBUYA SKY 전망대가 있는 빌딩)" width="1280" height="960" />
     <p class="hero-cap">사진: 위키미디어 공용 (CC) · ★ 4.7 · 후기 47.7K (클룩)</p>
   </article>
@@ -350,7 +357,7 @@ img{max-width:100%}
     <div class="info-grid"><div class="info-cell"><div class="k">위치</div><div class="v">시부야 스크램블 스퀘어 45~46층 (시부야역 직결)</div></div><div class="info-cell"><div class="k">운영시간</div><div class="v">10:00~22:30 (입장 마감 21:20)</div></div><div class="info-cell"><div class="k">입장 방식</div><div class="v">20분 단위 시간 지정제 · 모바일 QR 코드</div></div><div class="info-cell"><div class="k">공식 웹 요금</div><div class="v">성인 2,700엔(14:59 이전) / 3,400엔(15:00 이후) · 창구는 3,000엔 / 3,700엔</div></div><div class="info-cell"><div class="k">소인 티켓</div><div class="v">11세 이하(12세 초등학생 포함)는 당일 14층 창구 1,200엔 · 6세 미취학 무료</div></div><div class="info-cell"><div class="k">여권 안내</div><div class="v">2026년 11월 19일 입장분부터 해외 거주자는 여권 원본 제시</div></div><div class="info-cell wide"><div class="k">이용 순서</div><div class="v">예약 시간 20분 내 14층 입구 도착 → 모바일 QR 입장 → 재입장 불가</div></div></div>
 
     <h2 class="sec-h">✨ 특징</h2>
-    <div class="guide"><p>시부야 스카이 입장권은 입장일 2주 전 0시(일본 시간)에 판매를 시작합니다. 일몰 전후 시간대는 가장 인기가 높아 열리자마자 매진되는 경우가 많고, 20분 단위로 입장 시간을 지정하는 방식이라 예약한 시간대에 맞춰 14층 입구에 도착해야 합니다. 입장한 뒤에는 시간 제한이 없지만, 밖으로 나갔다가 다시 들어갈 수는 없습니다.</p><p>요금은 입장 시간대에 따라 다릅니다. 공식 웹 기준 성인은 14:59 이전 입장 2,700엔, 15:00 이후 입장 3,400엔이고, 현장 창구는 각각 3,000엔·3,700엔으로 비쌉니다. 11세 이하 소인 티켓은 온라인에서 팔지 않고 당일 14층 창구에서만 1,200엔에 판매하며, 6세 미취학 아동은 무료입니다. 2026년 11월 19일 입장분부터 해외 거주자는 입장 시 일행 전원의 여권 원본을 제시해야 합니다.</p><p>플랫폼별로는 클룩과 트립닷컴이 원화 결제로 시간 지정 티켓을 판매하고, 마이리얼트립은 시부야 스카이 단품 입장권을 취급하지 않습니다. 클룩 표시 기본 요금 22,000원은 14:59 이전 시간대 기준이며, 15:00 이후 시간대를 고르면 금액이 올라갑니다. 클룩 공식 &#x27;일본 어트랙션 5% 할인&#x27; 코드(일본어트랙션5%)를 적용하면 표시가에서 추가 절약이 가능합니다.</p><p>시부야 스카이 입장권 이용 순서는 예약한 시간 20분 안에 시부야 스크램블 스퀘어 14층 입구에 도착해 모바일 QR 코드를 제시하면 됩니다. 입장한 뒤에는 시간 제한이 없지만 밖으로 나갔다가 다시 들어갈 수 없고, 11세 이하 소인 티켓은 온라인 판매가 없어 당일 14층 창구에서 1,200엔에 구매해야 합니다. 2026년 11월 19일 입장분부터 해외 거주자는 일행 전원의 여권 원본을 제시해야 하므로 여권을 잊지 마시길 권합니다.</p><p>일몰 전후 시간대는 가장 인기가 높아 열리자마자 매진되는 경우가 많고, 15:00 이후 입장은 14:59 이전보다 요금이 높습니다. 클룩 표시 기본 요금 22,000원은 14:59 이전 시간대 기준이며, 클룩 &#x27;일본 어트랙션 5% 할인&#x27; 코드(일본어트랙션5%)를 적용하면 20,900원으로 계산됩니다. 트립닷컴에서는 일본 입장권 15% 코드(JPTK15, 최대 17,000원)를 쓸 수 있고, 마이리얼트립은 시부야 스카이 단품 입장권을 취급하지 않습니다.</p></div>
+    <div class="guide"><p>시부야 스카이는 시부야 스크램블 스퀘어 45~46층에 있는 지상 229m 야외 루프탑 전망대입니다.</p><p class="gl">시부야역과 바로 이어져 있어 이동 동선이 간단하고, 360도 파노라마를 볼 수 있습니다.</p><p>운영시간은 10:00~22:30이고 입장 마감은 21:20입니다.</p><p class="gl">20분 단위 시간 지정제로, 예약한 시간 20분 안에 14층 입구에 도착해 모바일 QR 코드를 제시하면 입장합니다.</p><p class="gl">입장 후에는 시간 제한이 없지만 밖으로 나갔다가 다시 들어갈 수는 없습니다.</p><p>입장 시간대는 14:59 이전과 15:00 이후로 나뉩니다.</p><p class="gl">표는 입장일 2주 전 0시(일본 시간)에 판매를 시작하고, 일몰 전후 시간대는 열리자마자 매진되는 경우가 많습니다.</p><p>11세 이하 소인 티켓은 온라인에서 팔지 않고 당일 14층 창구에서만 판매합니다.</p><p class="gl">6세 미취학 아동은 무료이며, 해외 거주자는 입장 시 일행 전원의 여권 원본을 제시해야 합니다.</p><p>스카이 엣지와 클라우드 해먹 같은 포토 스폿이 있어 해질녘과 야경을 사진으로 남기기 좋습니다.</p><p class="gl">강풍이나 비가 오면 야외 루프탑이 예고 없이 닫힐 수 있고, 큰 가방·삼각대·모자는 반입할 수 없습니다.</p><p>시부야 스카이 입장권은 클룩과 트립닷컴에서 시간 지정 티켓을 원화로 판매합니다.</p><p class="gl">시부야 스크램블 스퀘어는 시부야역과 바로 이어지는 복합 시설입니다.</p><p class="gl">마이리얼트립은 시부야 스카이 단품 입장권을 취급하지 않아 클룩·트립닷컴 등에서 확인해야 합니다.</p><p class="gl">클룩 평점은 4.7(후기 47.7K)로, 도쿄 대표 전망대 티켓으로 후기가 많습니다.</p><p class="gl">첫 도쿄 방문이라면 도쿄 주요 랜드마크를 한눈에 담기 좋습니다.</p><p class="gl">시부야역 직결이라 다른 일정과 묶어 방문하기 좋습니다.</p><p class="gl">일몰 전후 시간대를 노린다면 날짜가 정해지는 대로 미리 예약하시길 권합니다.</p><p class="gl">도쿄 시부야 스크램블 스퀘어 45~46층에 있는 전망대입니다.</p></div>
 
     <h2 class="sec-h">⚖️ 장단점</h2>
     <div class="pc-grid">
@@ -389,7 +396,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">20,900원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>참여 1일 전 23:59까지 무료 취소 (상품 기준)</span></div>
-          <p class="ota-note">코드 적용 예상 결제가 · 할인 한도·대상 상품은 결제 화면에서 확인</p>
+          <p class="ota-note">코드 적용 예상 결제가<br>할인 한도·대상 상품은 결제 화면에서 확인</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 클룩 &#x27;시부야 스카이 여행 추천&#x27; 페이지</p>
           <a class="ota-cta c-klook" href="https://affiliate.klook.com/redirect?aid=82631&amp;aff_adid=1618273&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F70672-shibuya-sky-tokyo%2F" target="_blank" rel="noopener sponsored">클룩에서 가격 확인 →</a>
         </div>
@@ -437,7 +444,7 @@ img{max-width:100%}
         </div></div>
 
     <div class="warn">
-      <strong>결제 전 확인</strong><br/>예약한 입장 시간 20분 안에 14층 입구에 도착해야 하며, 일찍 가도 그 시간 전에는 들어갈 수 없습니다. 15:00 이후 시간대는 요금이 더 높습니다. 야외 루프탑은 강풍·비로 예고 없이 닫힐 수 있고, 큰 가방·삼각대·모자는 반입이 금지됩니다. 2026년 11월 19일 입장분부터 해외 거주자는 여권 원본이 필요합니다. 결제 화면에서 최종 금액을 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.
+      <strong>결제 전 확인</strong><br/>예약한 입장 시간 20분 안에 14층 입구에 도착해야 하며, 일찍 가도 그 시간 전에는 들어갈 수 없습니다.<br>15:00 이후 시간대는 요금이 더 높습니다.<br>야외 루프탑은 강풍·비로 예고 없이 닫힐 수 있고, 큰 가방·삼각대·모자는 반입이 금지됩니다.<br>2026년 11월 19일 입장분부터 해외 거주자는 여권 원본이 필요합니다.<br>결제 화면에서 최종 금액을 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.
     </div>
   </section>
 
@@ -461,7 +468,7 @@ img{max-width:100%}
 
   <section class="panel faq" id="faq">
     <h2 class="sec-h" style="margin-top:0">자주 묻는 질문</h2>
-    <details open><summary>시부야 스카이 입장권은 언제 열리나요?</summary><p>입장일 2주 전 일본 시간 0시에 열립니다. 일몰 시간대는 열리자마자 매진되는 경우가 많습니다.</p></details><details ><summary>14:59 이전과 15시 이후 요금이 다른가요?</summary><p>네. 공식 웹 기준 성인 2,700엔(14:59 이전 입장)과 3,400엔(15:00 이후 입장)으로 나뉩니다.</p></details><details ><summary>아이 입장권은 어디서 사나요?</summary><p>11세 이하(12세 초등학생 포함)는 당일 14층 창구에서만 1,200엔에 판매하며 6세 미취학은 무료입니다.</p></details><details ><summary>마이리얼트립에서도 살 수 있나요?</summary><p>마이리얼트립은 시부야 스카이 단품 입장권을 취급하지 않아 클룩·트립닷컴 등에서 확인해야 합니다.</p></details><details ><summary>시부야 스카이 입장권 할인은 어떻게 받나요?</summary><p>클룩 표시 기본 요금 22,000원(14:59 이전 시간대 기준)에 &#x27;일본 어트랙션 5% 할인&#x27; 코드(일본어트랙션5%)를 적용하면 20,900원으로 계산됩니다. 트립닷컴은 일본 입장권 15% 코드(JPTK15, 최대 17,000원)를 쓸 수 있습니다. 할인 한도와 대상 상품은 결제 화면에서 확인하시길 권합니다.</p></details><details ><summary>시부야 스카이 입장 시 여권이 필요한가요?</summary><p>2026년 11월 19일 입장분부터 해외 거주자는 입장 시 일행 전원의 여권 원본을 제시해야 합니다.</p></details><details ><summary>시부야 스카이 추천 시간대는 언제인가요?</summary><p>일몰 전후 시간대가 가장 인기가 높아 열리자마자 매진되는 경우가 많습니다. 15:00 이후 입장은 14:59 이전보다 요금이 높으므로 시간대별 요금을 함께 비교하시길 권합니다.</p></details>
+    <details open><summary>시부야 스카이 입장권은 언제 열리나요?</summary><p>입장일 2주 전 일본 시간 0시에 열립니다. 일몰 시간대는 열리자마자 매진되는 경우가 많습니다.</p></details><details ><summary>14:59 이전과 15시 이후 요금이 다른가요?</summary><p>네. 공식 웹 기준 성인 2,700엔(14:59 이전 입장)과 3,400엔(15:00 이후 입장)으로 나뉩니다.</p></details><details ><summary>아이 입장권은 어디서 사나요?</summary><p>11세 이하(12세 초등학생 포함)는 당일 14층 창구에서만 1,200엔에 판매하며 6세 미취학은 무료입니다.</p></details><details ><summary>마이리얼트립에서도 살 수 있나요?</summary><p>마이리얼트립은 시부야 스카이 단품 입장권을 취급하지 않아 클룩·트립닷컴 등에서 확인해야 합니다.</p></details><details ><summary>시부야 스카이 입장권 할인은 어떻게 받나요?</summary><p>클룩 표시 기본 요금 22,000원(14:59 이전 시간대 기준)에<br>&#x27;일본 어트랙션 5% 할인&#x27; 코드(일본어트랙션5%)를 적용하면 20,900원으로 계산됩니다.<br>트립닷컴은 일본 입장권 15% 코드(JPTK15, 최대 17,000원)를 쓸 수 있습니다.<br>할인 한도와 대상 상품은 결제 화면에서 확인하시길 권합니다.</p></details><details ><summary>시부야 스카이 입장 시 여권이 필요한가요?</summary><p>2026년 11월 19일 입장분부터 해외 거주자는 입장 시 일행 전원의 여권 원본을 제시해야 합니다.</p></details><details ><summary>시부야 스카이 추천 시간대는 언제인가요?</summary><p>일몰 전후 시간대가 가장 인기가 높아 열리자마자 매진되는 경우가 많습니다.<br>15:00 이후 입장은 14:59 이전보다 요금이 높으므로 시간대별 요금을 함께 비교하시길 권합니다.</p></details>
   </section>
 
   <section class="panel" id="related">
