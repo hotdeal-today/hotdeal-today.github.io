@@ -166,6 +166,14 @@ img{max-width:100%}
 .guide p{margin:0 0 5px;font-size:14.5px;line-height:1.78;color:#374151;letter-spacing:-.005em}
 .guide p:not(.gl){margin-top:16px}
 .guide p:first-child{margin-top:0}
+.wordkeep,.guide p,.detail-lead,.faq p,.warn,.pc ul,.mini-box p,.checkpoints li,.ota-note,.pick-card p,.tip-sub,.hub-banner p,.card-desc,.cpn p{word-break:keep-all}
+.checkpoints{margin-top:16px;background:linear-gradient(135deg,#eff6ff 0%,#f8fbff 100%);border:1px solid var(--brand-line);border-left:4px solid var(--brand);border-radius:12px;padding:13px 15px 14px}
+.checkpoints .cp-title{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:900;color:var(--brand-dark);letter-spacing:-.01em;margin-bottom:8px}
+.checkpoints .cp-badge{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:999px;background:var(--brand);color:#fff;font-size:12px;font-weight:900;flex:none}
+.checkpoints ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.checkpoints li{display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:1.55;font-weight:700;color:#1e293b}
+.checkpoints li .ck{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:999px;background:#fff;border:1.5px solid var(--brand);color:var(--brand);font-size:11px;font-weight:900;flex:none;margin-top:2px}
+.footer .f-line{display:block}
 .rec-link{display:inline-block;margin-top:7px;font-size:12px;font-weight:800;color:var(--brand)}
 .compare-panel{background:var(--surface);border:2px solid #93c5fd;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .compare-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:14px}
@@ -358,6 +366,7 @@ img{max-width:100%}
 
     <h2 class="sec-h">✨ 특징</h2>
     <div class="guide"><p>리치몬드 호텔 텐진 니시도리는 후쿠오카 텐진 니시도리 상점가에 가까운 3성급 호텔입니다.</p><p class="gl">이와타야 백화점과 텐진 지하상가를 도보 약 2분 거리로 이용할 수 있습니다.</p><p>2019년 3월에 문을 연 호텔로, 하카타 오리를 모티브로 한 디자인과 거실처럼 편한 거주성을 갖췄습니다.</p><p class="gl">모더레이트 싱글(더블)을 제외한 객실은 욕실·화장실·세면대가 3점 독립형으로 설계되어 있습니다.</p><p class="gl">최대 한 객실에 4명까지 머물 수 있습니다.</p><p>지하철 공항선 덴진역과 니시테츠 후쿠오카(텐진)역이 가까워 하카타역과 공항 이동이 편합니다.</p><p class="gl">지하철 공항선 덴진역 서쪽 6번 출구에서 도보 3분 거리이고, 공항선을 타면 후쿠오카공항역까지 직통입니다.</p><p class="gl">지하철 텐진역과 버스터미널로 이동하기 쉬운 위치입니다.</p><p>1층 로열 호스트 레스토랑에서 조식 06:30~10:30(라스트 오더 10:00)에 이용할 수 있습니다.</p><p class="gl">4층에는 코인세탁실이, 5층에는 자판기·제빙기·전자레인지가 있습니다.</p><p class="gl">호텔 주차장은 없어 인근 유료 주차장을 이용해야 합니다.</p><p>저녁에는 텐진 야타이 거리와 나카스 가와바타 상점가를 걸어서 돌 수 있습니다.</p><p class="gl">평점은 여기어때 8.0(후기 3,642건), 아고다 8.3(4,894건), 트립닷컴 9.3(1,134건)입니다.</p><p class="gl">트립닷컴은 위치 점수를 9.7로 따로 표기했고, 여기어때 평점은 텐진 다른 호텔보다 낮은 편입니다.</p><p>후쿠오카시 숙박세는 1인 1박 기준으로 현장에서 별도 부과됩니다.</p><p class="gl">조식은 예약 옵션에 따라 별도이므로 예약 화면에서 확인하시길 권합니다.</p><p class="gl">트립닷컴 후쿠오카 추천 호텔이고, 아고다에서는 지난 24시간 27회 예약이 잡혔습니다.</p><p class="gl">모더레이트 싱글·모더레이트 더블룸 객실에는 유닛 배스가 완비되어 있습니다.</p><p class="gl">비즈니스 고객부터 관광 고객까지 폭넓게 이용하는 텐진 중심 호텔입니다.</p><p class="gl">호텔은 후쿠오카 텐진 지구에 있습니다.</p><p class="gl">텐진 니시도리 상점가와 텐진 지하상가도 도보 약 2분 거리입니다.</p><p class="gl">지하철 덴진역에서는 서쪽 6번 출구가 가장 가깝습니다.</p></div>
+    
 
     <h2 class="sec-h">⚖️ 장단점</h2>
     <div class="pc-grid">
@@ -417,7 +426,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">125,899원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>객실·요금별 상이 (예약 화면 확인)</span></div>
-          <p class="ota-note">페이지 표시 최저가 125,899원~ 표시<br>1인 1박<br>2027-01-10~11 조건<br>최저 객실 기준이라 취소 조건·객실에 따라 달라집니다</p>
+          <p class="ota-note">페이지 표시 최저가 125,899원~ 표시 · 1인 1박 · 2027-01-10~11 조건 · 최저 객실 기준이라 취소 조건·객실에 따라 달라집니다</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 트립닷컴 숙소 페이지 최저 객실 기본 요금</p>
           <a class="ota-cta c-trip" href="https://kr.trip.com/hotels/detail/?hotelId=25797449&amp;checkIn=2027-01-10&amp;checkOut=2027-01-11&amp;adult=1&amp;crn=1&amp;curr=KRW&amp;locale=ko-KR&amp;Allianceid=11610089&amp;SID=337726131" target="_blank" rel="noopener sponsored">트립닷컴에서 가격 확인 →</a>
         </div>
@@ -438,7 +447,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">203,713원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>객실·요금별 상이 (예약 화면 확인)</span></div>
-          <p class="ota-note">여기어때 해외 숙소 페이지 표시 6% 쿠폰 적용 예상 결제가<br>멤버십 표시 없음<br>쿠폰 대상·한도는 결제 화면에서 확인</p>
+          <p class="ota-note">여기어때 해외 숙소 페이지 표시 6% 쿠폰 적용 예상 결제가 · 멤버십 표시 없음 · 쿠폰 대상·한도는 결제 화면에서 확인</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 여기어때 해외 숙소 페이지 1박 요금 (1인 1박 · 2027-01-10~11)</p>
           <a class="ota-cta c-yeogi" href="https://www.yeogi.com/overseas-accommodations/1242831" target="_blank" rel="noopener sponsored">여기어때에서 가격 확인 →</a>
         </div></div>
@@ -490,7 +499,7 @@ img{max-width:100%}
     <a href="/coupon-v2-preview/tours/">일일 투어</a>
     <a href="/coupon-v2-preview/coupons/">이달의 쿠폰</a>
   </div>
-  <p class="footer"><strong>인포투데이 쿠폰</strong> · coupon.infotoday.kr<br/>📢 이 페이지의 제휴 링크를 통해 예약이 이루어지면 소정의 수수료를 제공받습니다. (예약 금액 추가 부담 없음)<br/>가격은 표시된 확인일 기준이며, 실제 결제가·적용 조건은 결제 화면에서 최종 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.</p>
+  <p class="footer"><span class="f-line"><strong>인포투데이 쿠폰</strong> · coupon.infotoday.kr</span><span class="f-line">📢 이 페이지의 제휴 링크를 통해 예약이 이루어지면 소정의 수수료를 제공받습니다. (예약 금액 추가 부담 없음)</span><span class="f-line">가격은 표시된 확인일 기준이며, 실제 결제가·적용 조건은 결제 화면에서 최종 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.</span></p>
 </footer>
 <script src="/coupon-v2-preview/assets/app.js"></script>
 </body>

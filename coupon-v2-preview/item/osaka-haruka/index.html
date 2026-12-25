@@ -166,6 +166,14 @@ img{max-width:100%}
 .guide p{margin:0 0 5px;font-size:14.5px;line-height:1.78;color:#374151;letter-spacing:-.005em}
 .guide p:not(.gl){margin-top:16px}
 .guide p:first-child{margin-top:0}
+.wordkeep,.guide p,.detail-lead,.faq p,.warn,.pc ul,.mini-box p,.checkpoints li,.ota-note,.pick-card p,.tip-sub,.hub-banner p,.card-desc,.cpn p{word-break:keep-all}
+.checkpoints{margin-top:16px;background:linear-gradient(135deg,#eff6ff 0%,#f8fbff 100%);border:1px solid var(--brand-line);border-left:4px solid var(--brand);border-radius:12px;padding:13px 15px 14px}
+.checkpoints .cp-title{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:900;color:var(--brand-dark);letter-spacing:-.01em;margin-bottom:8px}
+.checkpoints .cp-badge{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:999px;background:var(--brand);color:#fff;font-size:12px;font-weight:900;flex:none}
+.checkpoints ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.checkpoints li{display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:1.55;font-weight:700;color:#1e293b}
+.checkpoints li .ck{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:999px;background:#fff;border:1.5px solid var(--brand);color:var(--brand);font-size:11px;font-weight:900;flex:none;margin-top:2px}
+.footer .f-line{display:block}
 .rec-link{display:inline-block;margin-top:7px;font-size:12px;font-weight:800;color:var(--brand)}
 .compare-panel{background:var(--surface);border:2px solid #93c5fd;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .compare-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:14px}
@@ -358,6 +366,7 @@ img{max-width:100%}
 
     <h2 class="sec-h">✨ 특징</h2>
     <div class="guide"><p>하루카는 간사이공항역에서 출발해 덴노지, 오사카, 교토로 이어지는 JR 서일본의 공항 특급열차입니다.</p><p class="gl">간사이공항에서 덴노지·오사카를 거쳐 교토까지 직행합니다.</p><p class="gl">짐이 많거나 첫 도착·출국 날에 환승 없이 시내와 공항을 오갈 때 쓰기 좋습니다.</p><p>승차권은 편도 기준이며, 비지정석과 지정석 옵션으로 나뉩니다.</p><p class="gl">구간도 오사카·교토·덴노지 방면으로 나뉘므로 예약 화면에서 구간과 좌석을 함께 선택해야 합니다.</p><p class="gl">오사카·교토·덴노지 세 방면으로 나뉘어 있어 숙소 위치에 맞는 구간을 고르면 됩니다.</p><p>이용 순서는 예약 후 받은 모바일 티켓이나 교환 안내를 확인해 간사이공항역에서 승차하는 방식입니다.</p><p class="gl">구간별로 좌석 종류를 선택해야 하므로 예약 화면에서 구간과 좌석을 함께 확인하시길 권합니다.</p><p class="gl">차내에는 수하물 공간이 마련되어 있지만, 성수기에는 좌석과 짐 공간이 붐빌 수 있습니다.</p><p>비지정석은 성수기에 좌석 확보가 어려울 수 있으므로, 좌석을 보장받고 싶다면 지정석 옵션을 고르시길 권합니다.</p><p class="gl">공식 운임은 2026년 11월 1일 인상되어 이후에도 바뀔 수 있습니다.</p><p>클룩 평점 4.8(후기 48.3K), 마이리얼트립 4.9(1,613건), 트립닷컴 5.0(23건)의 후기를 받고 있습니다.</p><p class="gl">클룩 선택 수는 300만+ 건이고, 마이리얼트립 오사카 판매량 5·8위에 오른 상품입니다.</p><p class="gl">트립닷컴 예약 수는 1K+ 건입니다.</p><p>공항에서 바로 교토로 이동해 첫날부터 교토 일정을 시작할 때도 편합니다.</p><p class="gl">오사카·교토에서 공항으로 돌아가는 출국 날에도 같은 승차권을 쓸 수 있습니다.</p><p class="gl">예약 전에는 구간(간사이공항 → 오사카·교토·덴노지)과 좌석 종류(비지정석·지정석)를 정해야 합니다.</p><p class="gl">권종은 편도 승차권 성인 1인이며, 취소 조건은 상품·날짜별로 다릅니다.</p><p class="gl">입장 방식은 예약 후 모바일 티켓·교환 안내를 확인하는 방식입니다.</p><p class="gl">하루카는 간사이공항과 오사카·교토를 잇는 공항 특급열차입니다.</p><p class="gl">출국 날 공항으로 돌아가는 편도 승차권으로도 쓸 수 있습니다.</p><p class="gl">하루카는 간사이공항에서 덴노지·오사카·교토로 직행합니다.</p></div>
+    
 
     <h2 class="sec-h">⚖️ 장단점</h2>
     <div class="pc-grid">
@@ -396,7 +405,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">19,700원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>상품·날짜별 확인</span></div>
-          <p class="ota-note">간사이공항→오사카 비지정석 19,700원~<br>→교토 25,300원~<br>지정석 27,400·33,000<br>공식 운임 1,900·2,700엔 수준</p>
+          <p class="ota-note">간사이공항→오사카 비지정석 19,700원~ · →교토 25,300원~ · 지정석 27,400·33,000 · 공식 운임 1,900·2,700엔 수준</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 클룩 &#x27;JR 하루카&#x27; 목록 표시가</p>
           <a class="ota-cta c-klook" href="https://affiliate.klook.com/redirect?aid=82631&amp;aff_adid=1618273&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F18400-jr-haruka-airport-express-train-tickets-osaka%2F" target="_blank" rel="noopener sponsored">클룩에서 가격 확인 →</a>
         </div>
@@ -438,7 +447,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">6,517원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>상품·날짜별 확인</span></div>
-          <p class="ota-note">판매량순 기본 요금 6,517원~ (구간·옵션 선택 시 상승)<br>실물권 교환 상품 6084085도 6,517원~</p>
+          <p class="ota-note">판매량순 기본 요금 6,517원~ (구간·옵션 선택 시 상승) · 실물권 교환 상품 6084085도 6,517원~</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 마이리얼트립 판매량순 기본 요금</p>
           <a class="ota-cta c-mrt" href="https://experiences.myrealtrip.com/products/6082989" target="_blank" rel="noopener sponsored">마이리얼트립에서 가격 확인 →</a>
         </div></div>
@@ -490,7 +499,7 @@ img{max-width:100%}
     <a href="/coupon-v2-preview/tours/">일일 투어</a>
     <a href="/coupon-v2-preview/coupons/">이달의 쿠폰</a>
   </div>
-  <p class="footer"><strong>인포투데이 쿠폰</strong> · coupon.infotoday.kr<br/>📢 이 페이지의 제휴 링크를 통해 예약이 이루어지면 소정의 수수료를 제공받습니다. (예약 금액 추가 부담 없음)<br/>가격은 표시된 확인일 기준이며, 실제 결제가·적용 조건은 결제 화면에서 최종 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.</p>
+  <p class="footer"><span class="f-line"><strong>인포투데이 쿠폰</strong> · coupon.infotoday.kr</span><span class="f-line">📢 이 페이지의 제휴 링크를 통해 예약이 이루어지면 소정의 수수료를 제공받습니다. (예약 금액 추가 부담 없음)</span><span class="f-line">가격은 표시된 확인일 기준이며, 실제 결제가·적용 조건은 결제 화면에서 최종 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.</span></p>
 </footer>
 <script src="/coupon-v2-preview/assets/app.js"></script>
 </body>

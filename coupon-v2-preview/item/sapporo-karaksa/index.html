@@ -166,6 +166,14 @@ img{max-width:100%}
 .guide p{margin:0 0 5px;font-size:14.5px;line-height:1.78;color:#374151;letter-spacing:-.005em}
 .guide p:not(.gl){margin-top:16px}
 .guide p:first-child{margin-top:0}
+.wordkeep,.guide p,.detail-lead,.faq p,.warn,.pc ul,.mini-box p,.checkpoints li,.ota-note,.pick-card p,.tip-sub,.hub-banner p,.card-desc,.cpn p{word-break:keep-all}
+.checkpoints{margin-top:16px;background:linear-gradient(135deg,#eff6ff 0%,#f8fbff 100%);border:1px solid var(--brand-line);border-left:4px solid var(--brand);border-radius:12px;padding:13px 15px 14px}
+.checkpoints .cp-title{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:900;color:var(--brand-dark);letter-spacing:-.01em;margin-bottom:8px}
+.checkpoints .cp-badge{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:999px;background:var(--brand);color:#fff;font-size:12px;font-weight:900;flex:none}
+.checkpoints ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.checkpoints li{display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:1.55;font-weight:700;color:#1e293b}
+.checkpoints li .ck{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:999px;background:#fff;border:1.5px solid var(--brand);color:var(--brand);font-size:11px;font-weight:900;flex:none;margin-top:2px}
+.footer .f-line{display:block}
 .rec-link{display:inline-block;margin-top:7px;font-size:12px;font-weight:800;color:var(--brand)}
 .compare-panel{background:var(--surface);border:2px solid #93c5fd;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .compare-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:14px}
@@ -358,6 +366,7 @@ img{max-width:100%}
 
     <h2 class="sec-h">✨ 특징</h2>
     <div class="guide"><p>카락사 호텔 삿포로는 삿포로 스스키노의 다누키코지 바로 앞에 있는 호텔입니다.</p><p class="gl">스스키노 상점가 아케이드가 바로 주변이라 눈이 오는 겨울에도 이동이 수월합니다.</p><p>지하철 난보쿠선 스스키노역과 도자이선·도호선 오도리역을 도보로 쓸 수 있습니다.</p><p class="gl">삿포로역과 오도리 공원, TV타워 방면 이동이 편합니다.</p><p class="gl">오도리 공원까지 도보 6분, 삿포로 시계탑은 0.9km, 삿포로 TV 타워는 1km 거리입니다.</p><p>호텔에는 177개 객실이 있고, 객실마다 냉장고와 평면 TV, 무료 무선 인터넷, 전기 주전자가 마련되어 있습니다.</p><p class="gl">객실 정돈 서비스는 매일 제공됩니다.</p><p class="gl">아침식사 뷔페는 06:30~10:00에 운영하며, 레스토랑도 있습니다.</p><p>24시간 프런트 데스크와 익스프레스 체크인, 여행 가방 보관 서비스가 있습니다.</p><p class="gl">공용 전자레인지와 자동판매기도 있고, 주차 공간은 한정되어 있으며 셀프 주차는 별도입니다.</p><p class="gl">체크인은 15:00, 체크아웃은 11:00입니다.</p><p>평점은 여기어때 9.0(후기 14,190건), 아고다 9.0(17,962건), 트립닷컴 9.3(926건)입니다.</p><p class="gl">트립닷컴 삿포로 업스케일 호텔 순위 4위에 올랐고, 아고다 2024 여행객 인기 숙소로 선정되었습니다.</p><p class="gl">아고다 후기가 1.8만 건 가까이 쌓인 호텔입니다.</p><p>스스키노 번화가 안이라 밤 시간대에는 소음이 있을 수 있습니다.</p><p class="gl">숙박세는 지자체 기준에 따라 현장 별도 부과될 수 있고, 조식은 예약 옵션에 따라 별도일 수 있습니다.</p><p class="gl">스스키노 야간 일정이나 겨울 삿포로 여행의 숙소로 잘 맞습니다.</p><p class="gl">삿포로역까지는 지하철 난보쿠선으로 한 정거장 거리입니다.</p><p class="gl">오도리 공원과 TV타워, 시계탑 등 삿포로 시내 명소가 도보권에 있습니다.</p><p class="gl">타누키코지 삿포로 스트릿이 바로 앞이어서 저녁 산책과 식사에 좋습니다.</p><p class="gl">객실에는 전용 욕실과 무료 세면용품, 비데가 마련되어 있습니다.</p><p class="gl">삿포로 시내 중심에 위치해 겨울 여행의 거점으로 쓰기 좋습니다.</p></div>
+    
 
     <h2 class="sec-h">⚖️ 장단점</h2>
     <div class="pc-grid">
@@ -417,7 +426,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">234,612원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>객실·요금별 상이 (예약 화면 확인)</span></div>
-          <p class="ota-note">페이지 표시 최저가 234,612원~ 표시<br>1인 1박<br>2027-01-10~11 조건<br>최저 객실 기준이라 취소 조건·객실에 따라 달라집니다</p>
+          <p class="ota-note">페이지 표시 최저가 234,612원~ 표시 · 1인 1박 · 2027-01-10~11 조건 · 최저 객실 기준이라 취소 조건·객실에 따라 달라집니다</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 트립닷컴 숙소 페이지 최저 객실 기본 요금</p>
           <a class="ota-cta c-trip" href="https://kr.trip.com/hotels/detail/?hotelId=9147711&amp;checkIn=2027-01-10&amp;checkOut=2027-01-11&amp;adult=1&amp;crn=1&amp;curr=KRW&amp;locale=ko-KR&amp;Allianceid=11610089&amp;SID=337726131" target="_blank" rel="noopener sponsored">트립닷컴에서 가격 확인 →</a>
         </div>
@@ -438,7 +447,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">351,740원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>객실·요금별 상이 (예약 화면 확인)</span></div>
-          <p class="ota-note">여기어때 해외 숙소 페이지 표시 4% 쿠폰 적용 예상 결제가<br>멤버십 표시가 351,594원<br>쿠폰 대상·한도는 결제 화면에서 확인</p>
+          <p class="ota-note">여기어때 해외 숙소 페이지 표시 4% 쿠폰 적용 예상 결제가 · 멤버십 표시가 351,594원 · 쿠폰 대상·한도는 결제 화면에서 확인</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 여기어때 해외 숙소 페이지 1박 요금 (1인 1박 · 2027-01-10~11)</p>
           <a class="ota-cta c-yeogi" href="https://www.yeogi.com/overseas-accommodations/12393" target="_blank" rel="noopener sponsored">여기어때에서 가격 확인 →</a>
         </div></div>
@@ -490,7 +499,7 @@ img{max-width:100%}
     <a href="/coupon-v2-preview/tours/">일일 투어</a>
     <a href="/coupon-v2-preview/coupons/">이달의 쿠폰</a>
   </div>
-  <p class="footer"><strong>인포투데이 쿠폰</strong> · coupon.infotoday.kr<br/>📢 이 페이지의 제휴 링크를 통해 예약이 이루어지면 소정의 수수료를 제공받습니다. (예약 금액 추가 부담 없음)<br/>가격은 표시된 확인일 기준이며, 실제 결제가·적용 조건은 결제 화면에서 최종 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.</p>
+  <p class="footer"><span class="f-line"><strong>인포투데이 쿠폰</strong> · coupon.infotoday.kr</span><span class="f-line">📢 이 페이지의 제휴 링크를 통해 예약이 이루어지면 소정의 수수료를 제공받습니다. (예약 금액 추가 부담 없음)</span><span class="f-line">가격은 표시된 확인일 기준이며, 실제 결제가·적용 조건은 결제 화면에서 최종 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.</span></p>
 </footer>
 <script src="/coupon-v2-preview/assets/app.js"></script>
 </body>

@@ -166,6 +166,14 @@ img{max-width:100%}
 .guide p{margin:0 0 5px;font-size:14.5px;line-height:1.78;color:#374151;letter-spacing:-.005em}
 .guide p:not(.gl){margin-top:16px}
 .guide p:first-child{margin-top:0}
+.wordkeep,.guide p,.detail-lead,.faq p,.warn,.pc ul,.mini-box p,.checkpoints li,.ota-note,.pick-card p,.tip-sub,.hub-banner p,.card-desc,.cpn p{word-break:keep-all}
+.checkpoints{margin-top:16px;background:linear-gradient(135deg,#eff6ff 0%,#f8fbff 100%);border:1px solid var(--brand-line);border-left:4px solid var(--brand);border-radius:12px;padding:13px 15px 14px}
+.checkpoints .cp-title{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:900;color:var(--brand-dark);letter-spacing:-.01em;margin-bottom:8px}
+.checkpoints .cp-badge{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:999px;background:var(--brand);color:#fff;font-size:12px;font-weight:900;flex:none}
+.checkpoints ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.checkpoints li{display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:1.55;font-weight:700;color:#1e293b}
+.checkpoints li .ck{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:999px;background:#fff;border:1.5px solid var(--brand);color:var(--brand);font-size:11px;font-weight:900;flex:none;margin-top:2px}
+.footer .f-line{display:block}
 .rec-link{display:inline-block;margin-top:7px;font-size:12px;font-weight:800;color:var(--brand)}
 .compare-panel{background:var(--surface);border:2px solid #93c5fd;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
 .compare-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:14px}
@@ -358,6 +366,7 @@ img{max-width:100%}
 
     <h2 class="sec-h">✨ 특징</h2>
     <div class="guide"><p>시부야 스카이는 시부야 스크램블 스퀘어 45~46층에 있는 지상 229m 야외 루프탑 전망대입니다.</p><p class="gl">시부야역과 바로 이어져 있어 이동 동선이 간단하고, 360도 파노라마를 볼 수 있습니다.</p><p>운영시간은 10:00~22:30이고 입장 마감은 21:20입니다.</p><p class="gl">20분 단위 시간 지정제로, 예약한 시간 20분 안에 14층 입구에 도착해 모바일 QR 코드를 제시하면 입장합니다.</p><p class="gl">입장 후에는 시간 제한이 없지만 밖으로 나갔다가 다시 들어갈 수는 없습니다.</p><p>입장 시간대는 14:59 이전과 15:00 이후로 나뉩니다.</p><p class="gl">표는 입장일 2주 전 0시(일본 시간)에 판매를 시작하고, 일몰 전후 시간대는 열리자마자 매진되는 경우가 많습니다.</p><p>11세 이하 소인 티켓은 온라인에서 팔지 않고 당일 14층 창구에서만 판매합니다.</p><p class="gl">6세 미취학 아동은 무료이며, 해외 거주자는 입장 시 일행 전원의 여권 원본을 제시해야 합니다.</p><p>스카이 엣지와 클라우드 해먹 같은 포토 스폿이 있어 해질녘과 야경을 사진으로 남기기 좋습니다.</p><p class="gl">강풍이나 비가 오면 야외 루프탑이 예고 없이 닫힐 수 있고, 큰 가방·삼각대·모자는 반입할 수 없습니다.</p><p>시부야 스카이 입장권은 클룩과 트립닷컴에서 시간 지정 티켓을 원화로 판매합니다.</p><p class="gl">시부야 스크램블 스퀘어는 시부야역과 바로 이어지는 복합 시설입니다.</p><p class="gl">마이리얼트립은 시부야 스카이 단품 입장권을 취급하지 않아 클룩·트립닷컴 등에서 확인해야 합니다.</p><p class="gl">클룩 평점은 4.7(후기 47.7K)로, 도쿄 대표 전망대 티켓으로 후기가 많습니다.</p><p class="gl">첫 도쿄 방문이라면 도쿄 주요 랜드마크를 한눈에 담기 좋습니다.</p><p class="gl">시부야역 직결이라 다른 일정과 묶어 방문하기 좋습니다.</p><p class="gl">일몰 전후 시간대를 노린다면 날짜가 정해지는 대로 미리 예약하시길 권합니다.</p><p class="gl">도쿄 시부야 스크램블 스퀘어 45~46층에 있는 전망대입니다.</p></div>
+    
 
     <h2 class="sec-h">⚖️ 장단점</h2>
     <div class="pc-grid">
@@ -396,7 +405,7 @@ img{max-width:100%}
             <div class="ota-row total"><span>최종가</span><span><strong class="best-price">20,900원</strong></span></div>
           </div>
           <div class="ota-cancel"><span>취소 조건</span><span>참여 1일 전 23:59까지 무료 취소 (상품 기준)</span></div>
-          <p class="ota-note">코드 적용 예상 결제가<br>할인 한도·대상 상품은 결제 화면에서 확인</p>
+          <p class="ota-note">코드 적용 예상 결제가 · 할인 한도·대상 상품은 결제 화면에서 확인</p>
           <p class="ota-meta">가격 확인일 2026-12-24 · 클룩 &#x27;시부야 스카이 여행 추천&#x27; 페이지</p>
           <a class="ota-cta c-klook" href="https://affiliate.klook.com/redirect?aid=82631&amp;aff_adid=1618273&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F70672-shibuya-sky-tokyo%2F" target="_blank" rel="noopener sponsored">클룩에서 가격 확인 →</a>
         </div>
@@ -490,7 +499,7 @@ img{max-width:100%}
     <a href="/coupon-v2-preview/tours/">일일 투어</a>
     <a href="/coupon-v2-preview/coupons/">이달의 쿠폰</a>
   </div>
-  <p class="footer"><strong>인포투데이 쿠폰</strong> · coupon.infotoday.kr<br/>📢 이 페이지의 제휴 링크를 통해 예약이 이루어지면 소정의 수수료를 제공받습니다. (예약 금액 추가 부담 없음)<br/>가격은 표시된 확인일 기준이며, 실제 결제가·적용 조건은 결제 화면에서 최종 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.</p>
+  <p class="footer"><span class="f-line"><strong>인포투데이 쿠폰</strong> · coupon.infotoday.kr</span><span class="f-line">📢 이 페이지의 제휴 링크를 통해 예약이 이루어지면 소정의 수수료를 제공받습니다. (예약 금액 추가 부담 없음)</span><span class="f-line">가격은 표시된 확인일 기준이며, 실제 결제가·적용 조건은 결제 화면에서 최종 확인하세요. 카드사별 추가 할인은 보유 카드에 따라 별도 적용될 수 있습니다.</span></p>
 </footer>
 <script src="/coupon-v2-preview/assets/app.js"></script>
 </body>
